@@ -28,124 +28,2671 @@
         "about-elements"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/alkinous-de-doctrina-platonis": {
+      "id": "bibliography/alkinous-de-doctrina-platonis",
+      "docname": "bibliography/alkinous-de-doctrina-platonis",
+      "type": "reference",
+      "title": "Alkinous: De Doctrina Platonis",
+      "url": "https://geometor.github.io/elements/bibliography/alkinous-de-doctrina-platonis.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: alkinous:de-doctrina-platonis Author: Alkinous Work: De Doctrina Platonis",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Alkinous: De Doctrina Platonis",
+      "facets": {
+        "author": "Alkinous"
+      },
+      "bib": {
+        "citation_key": "alkinous_de_doctrina_platonis"
+      },
+      "labels": [
+        "cite-alkinous-de-doctrina-platonis"
+      ]
+    },
+    "bibliography/allman-greek-geometry": {
+      "id": "bibliography/allman-greek-geometry",
+      "docname": "bibliography/allman-greek-geometry",
+      "type": "reference",
+      "title": "George Johnston Allman: Greek Geometry from Thales to Euclid (1889)",
+      "url": "https://geometor.github.io/elements/bibliography/allman-greek-geometry.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: allman:greek-geometry Author: George Johnston Allman Work: Greek Geometry from Thales to Euclid (1889)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "George Johnston Allman",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1889",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "allman_greek_geometry"
+      },
+      "labels": [
+        "cite-allman-greek-geometry"
+      ]
+    },
+    "bibliography/apollonius-comparison-solids": {
+      "id": "bibliography/apollonius-comparison-solids",
+      "docname": "bibliography/apollonius-comparison-solids",
+      "type": "reference",
+      "title": "Apollonius of Perga: Comparison of the Dodecahedron and the Icosahedron",
+      "url": "https://geometor.github.io/elements/bibliography/apollonius-comparison-solids.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: apollonius:comparison-solids Author: Apollonius of Perga Work: Comparison of the Dodecahedron and the Icosahedron",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga: Comparison of the Dodecahedron and the Icosahedron",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "apollonius_comparison_solids"
+      },
+      "labels": [
+        "cite-apollonius-comparison-solids"
+      ]
+    },
+    "bibliography/apollonius-conics": {
+      "id": "bibliography/apollonius-conics",
+      "docname": "bibliography/apollonius-conics",
+      "type": "reference",
+      "title": "Apollonius of Perga: Conics (Κωνικά)",
+      "url": "https://geometor.github.io/elements/bibliography/apollonius-conics.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: apollonius:conics Author: Apollonius of Perga Work: Conics (Κωνικά)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga: Conics (Κωνικά)",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "apollonius_conics"
+      },
+      "labels": [
+        "cite-apollonius-conics"
+      ]
+    },
+    "bibliography/apollonius-plane-loci": {
+      "id": "bibliography/apollonius-plane-loci",
+      "docname": "bibliography/apollonius-plane-loci",
+      "type": "reference",
+      "title": "Apollonius of Perga: Plane Loci (Τόποι ἐπίπεδοι)",
+      "url": "https://geometor.github.io/elements/bibliography/apollonius-plane-loci.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: apollonius:plane-loci Author: Apollonius of Perga Work: Plane Loci (Τόποι ἐπίπεδοι)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga: Plane Loci (Τόποι ἐπίπεδοι)",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "apollonius_plane_loci"
+      },
+      "labels": [
+        "cite-apollonius-plane-loci"
+      ]
+    },
+    "bibliography/apollonius-tactiones": {
+      "id": "bibliography/apollonius-tactiones",
+      "docname": "bibliography/apollonius-tactiones",
+      "type": "reference",
+      "title": "Apollonius of Perga: Tactiones",
+      "url": "https://geometor.github.io/elements/bibliography/apollonius-tactiones.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: apollonius:tactiones Author: Apollonius of Perga Work: Tactiones",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga: Tactiones",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "apollonius_tactiones"
+      },
+      "labels": [
+        "cite-apollonius-tactiones"
+      ]
+    },
+    "bibliography/archimedes-conoids-and-spheroids": {
+      "id": "bibliography/archimedes-conoids-and-spheroids",
+      "docname": "bibliography/archimedes-conoids-and-spheroids",
+      "type": "reference",
+      "title": "Archimedes of Syracuse: On Conoids and Spheroids",
+      "url": "https://geometor.github.io/elements/bibliography/archimedes-conoids-and-spheroids.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: archimedes:conoids-and-spheroids Author: Archimedes of Syracuse Work: On Conoids and Spheroids",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Archimedes of Syracuse: On Conoids and Spheroids",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_conoids_and_spheroids"
+      },
+      "labels": [
+        "cite-archimedes-conoids-and-spheroids"
+      ]
+    },
+    "bibliography/archimedes-equilibrium-of-planes": {
+      "id": "bibliography/archimedes-equilibrium-of-planes",
+      "docname": "bibliography/archimedes-equilibrium-of-planes",
+      "type": "reference",
+      "title": "Archimedes of Syracuse: On the Equilibrium of Planes",
+      "url": "https://geometor.github.io/elements/bibliography/archimedes-equilibrium-of-planes.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: archimedes:equilibrium-of-planes Author: Archimedes of Syracuse Work: On the Equilibrium of Planes",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Archimedes of Syracuse: On the Equilibrium of Planes",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_equilibrium_of_planes"
+      },
+      "labels": [
+        "cite-archimedes-equilibrium-of-planes"
+      ]
+    },
+    "bibliography/archimedes-liber-assumptorum": {
+      "id": "bibliography/archimedes-liber-assumptorum",
+      "docname": "bibliography/archimedes-liber-assumptorum",
+      "type": "reference",
+      "title": "Archimedes of Syracuse: Liber Assumptorum (Book of Lemmas)",
+      "url": "https://geometor.github.io/elements/bibliography/archimedes-liber-assumptorum.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: archimedes:liber-assumptorum Author: Archimedes of Syracuse Work: Liber Assumptorum (Book of Lemmas)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Archimedes of Syracuse: Liber Assumptorum (Book of Lemmas)",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_liber_assumptorum"
+      },
+      "labels": [
+        "cite-archimedes-liber-assumptorum"
+      ]
+    },
+    "bibliography/archimedes-methodus": {
+      "id": "bibliography/archimedes-methodus",
+      "docname": "bibliography/archimedes-methodus",
+      "type": "reference",
+      "title": "Archimedes of Syracuse: The Method of Mechanical Theorems (Ἐφόδιον)",
+      "url": "https://geometor.github.io/elements/bibliography/archimedes-methodus.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: archimedes:methodus Author: Archimedes of Syracuse Work: The Method of Mechanical Theorems (Ἐφόδιον)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Archimedes of Syracuse: The Method of Mechanical Theorems (Ἐφόδιον)",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_methodus"
+      },
+      "labels": [
+        "cite-archimedes-methodus"
+      ]
+    },
+    "bibliography/archimedes-quadrature-of-parabola": {
+      "id": "bibliography/archimedes-quadrature-of-parabola",
+      "docname": "bibliography/archimedes-quadrature-of-parabola",
+      "type": "reference",
+      "title": "Archimedes of Syracuse: Quadrature of the Parabola",
+      "url": "https://geometor.github.io/elements/bibliography/archimedes-quadrature-of-parabola.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: archimedes:quadrature-of-parabola Author: Archimedes of Syracuse Work: Quadrature of the Parabola",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Archimedes of Syracuse: Quadrature of the Parabola",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_quadrature_of_parabola"
+      },
+      "labels": [
+        "cite-archimedes-quadrature-of-parabola"
+      ]
+    },
+    "bibliography/archimedes-sphere-and-cylinder": {
+      "id": "bibliography/archimedes-sphere-and-cylinder",
+      "docname": "bibliography/archimedes-sphere-and-cylinder",
+      "type": "reference",
+      "title": "Archimedes of Syracuse: On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου)",
+      "url": "https://geometor.github.io/elements/bibliography/archimedes-sphere-and-cylinder.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: archimedes:sphere-and-cylinder Author: Archimedes of Syracuse Work: On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Archimedes of Syracuse: On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου)",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_sphere_and_cylinder"
+      },
+      "labels": [
+        "cite-archimedes-sphere-and-cylinder"
+      ]
+    },
+    "bibliography/aristaeus-comparison-five-solids": {
+      "id": "bibliography/aristaeus-comparison-five-solids",
+      "docname": "bibliography/aristaeus-comparison-five-solids",
+      "type": "reference",
+      "title": "Aristaeus the Elder: Comparison of the Five Regular Solids",
+      "url": "https://geometor.github.io/elements/bibliography/aristaeus-comparison-five-solids.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristaeus:comparison-five-solids Author: Aristaeus the Elder Work: Comparison of the Five Regular Solids",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristaeus the Elder: Comparison of the Five Regular Solids",
+      "facets": {
+        "author": "Aristaeus the Elder"
+      },
+      "bib": {
+        "citation_key": "aristaeus_comparison_five_solids"
+      },
+      "labels": [
+        "cite-aristaeus-comparison-five-solids"
+      ]
+    },
+    "bibliography/aristaeus-solid-loci": {
+      "id": "bibliography/aristaeus-solid-loci",
+      "docname": "bibliography/aristaeus-solid-loci",
+      "type": "reference",
+      "title": "Aristaeus the Elder: Solid Loci (Τόποι στερεοί)",
+      "url": "https://geometor.github.io/elements/bibliography/aristaeus-solid-loci.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristaeus:solid-loci Author: Aristaeus the Elder Work: Solid Loci (Τόποι στερεοί)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristaeus the Elder: Solid Loci (Τόποι στερεοί)",
+      "facets": {
+        "author": "Aristaeus the Elder"
+      },
+      "bib": {
+        "citation_key": "aristaeus_solid_loci"
+      },
+      "labels": [
+        "cite-aristaeus-solid-loci"
+      ]
+    },
+    "bibliography/aristotle-anal-post": {
+      "id": "bibliography/aristotle-anal-post",
+      "docname": "bibliography/aristotle-anal-post",
+      "type": "reference",
+      "title": "Aristotle: Analytica Posteriora (Posterior Analytics)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-anal-post.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:anal-post Author: Aristotle Work: Analytica Posteriora (Posterior Analytics)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: Analytica Posteriora (Posterior Analytics)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_anal_post"
+      },
+      "labels": [
+        "cite-aristotle-anal-post"
+      ]
+    },
+    "bibliography/aristotle-anal-prior": {
+      "id": "bibliography/aristotle-anal-prior",
+      "docname": "bibliography/aristotle-anal-prior",
+      "type": "reference",
+      "title": "Aristotle: Analytica Priora (Prior Analytics)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-anal-prior.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:anal-prior Author: Aristotle Work: Analytica Priora (Prior Analytics)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: Analytica Priora (Prior Analytics)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_anal_prior"
+      },
+      "labels": [
+        "cite-aristotle-anal-prior"
+      ]
+    },
+    "bibliography/aristotle-de-anima": {
+      "id": "bibliography/aristotle-de-anima",
+      "docname": "bibliography/aristotle-de-anima",
+      "type": "reference",
+      "title": "Aristotle: De Anima (On the Soul)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-de-anima.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:de-anima Author: Aristotle Work: De Anima (On the Soul)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: De Anima (On the Soul)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_de_anima"
+      },
+      "labels": [
+        "cite-aristotle-de-anima"
+      ]
+    },
+    "bibliography/aristotle-de-caelo": {
+      "id": "bibliography/aristotle-de-caelo",
+      "docname": "bibliography/aristotle-de-caelo",
+      "type": "reference",
+      "title": "Aristotle: De Caelo (On the Heavens)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-de-caelo.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:de-caelo Author: Aristotle Work: De Caelo (On the Heavens)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: De Caelo (On the Heavens)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_de_caelo"
+      },
+      "labels": [
+        "cite-aristotle-de-caelo"
+      ]
+    },
+    "bibliography/aristotle-eth-nic": {
+      "id": "bibliography/aristotle-eth-nic",
+      "docname": "bibliography/aristotle-eth-nic",
+      "type": "reference",
+      "title": "Aristotle: Ethica Nicomachea (Nicomachean Ethics)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-eth-nic.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:eth-nic Author: Aristotle Work: Ethica Nicomachea (Nicomachean Ethics)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: Ethica Nicomachea (Nicomachean Ethics)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_eth_nic"
+      },
+      "labels": [
+        "cite-aristotle-eth-nic"
+      ]
+    },
+    "bibliography/aristotle-met": {
+      "id": "bibliography/aristotle-met",
+      "docname": "bibliography/aristotle-met",
+      "type": "reference",
+      "title": "Aristotle: Metaphysica (Metaphysics)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-met.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:met Author: Aristotle Work: Metaphysica (Metaphysics)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: Metaphysica (Metaphysics)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_met"
+      },
+      "labels": [
+        "cite-aristotle-met"
+      ]
+    },
+    "bibliography/aristotle-meteorologica": {
+      "id": "bibliography/aristotle-meteorologica",
+      "docname": "bibliography/aristotle-meteorologica",
+      "type": "reference",
+      "title": "Aristotle: Meteorologica",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-meteorologica.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:meteorologica Author: Aristotle Work: Meteorologica",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: Meteorologica",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_meteorologica"
+      },
+      "labels": [
+        "cite-aristotle-meteorologica"
+      ]
+    },
+    "bibliography/aristotle-phys": {
+      "id": "bibliography/aristotle-phys",
+      "docname": "bibliography/aristotle-phys",
+      "type": "reference",
+      "title": "Aristotle: Physica (Physics)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-phys.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:phys Author: Aristotle Work: Physica (Physics)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: Physica (Physics)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_phys"
+      },
+      "labels": [
+        "cite-aristotle-phys"
+      ]
+    },
+    "bibliography/aristotle-topics": {
+      "id": "bibliography/aristotle-topics",
+      "docname": "bibliography/aristotle-topics",
+      "type": "reference",
+      "title": "Aristotle: Topica (Topics)",
+      "url": "https://geometor.github.io/elements/bibliography/aristotle-topics.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: aristotle:topics Author: Aristotle Work: Topica (Topics)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Aristotle: Topica (Topics)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_topics"
+      },
+      "labels": [
+        "cite-aristotle-topics"
+      ]
+    },
+    "bibliography/barrow-lectiones-cantabrigienses": {
+      "id": "bibliography/barrow-lectiones-cantabrigienses",
+      "docname": "bibliography/barrow-lectiones-cantabrigienses",
+      "type": "reference",
+      "title": "Isaac Barrow: Lectiones Mathematicae Cantabrigienses (1683)",
+      "url": "https://geometor.github.io/elements/bibliography/barrow-lectiones-cantabrigienses.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: barrow:lectiones-cantabrigienses Author: Isaac Barrow Work: Lectiones Mathematicae Cantabrigienses (1683)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Isaac Barrow: Lectiones Mathematicae Cantabrigienses (1683)",
+      "facets": {
+        "author": "Isaac Barrow",
+        "year": "1683",
+        "year_sort": 1683,
+        "year_display": "1683"
+      },
+      "bib": {
+        "citation_key": "barrow_lectiones_cantabrigienses"
+      },
+      "labels": [
+        "cite-barrow-lectiones-cantabrigienses"
+      ]
+    },
+    "bibliography/boethius-de-institutione-musica": {
+      "id": "bibliography/boethius-de-institutione-musica",
+      "docname": "bibliography/boethius-de-institutione-musica",
+      "type": "reference",
+      "title": "Boethius: De Institutione Musica",
+      "url": "https://geometor.github.io/elements/bibliography/boethius-de-institutione-musica.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: boethius:de-institutione-musica Author: Boethius Work: De Institutione Musica",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Boethius: De Institutione Musica",
+      "facets": {
+        "author": "Boethius",
+        "year": "510",
+        "year_sort": 510,
+        "year_label": "ca. 510 CE",
+        "year_display": "ca. 510 CE"
+      },
+      "bib": {
+        "citation_key": "boethius_de_institutione_musica"
+      },
+      "labels": [
+        "cite-boethius-de-institutione-musica"
+      ]
+    },
+    "bibliography/cantor-vorlesungen": {
+      "id": "bibliography/cantor-vorlesungen",
+      "docname": "bibliography/cantor-vorlesungen",
+      "type": "reference",
+      "title": "Moritz Cantor: Vorlesungen über Geschichte der Mathematik (1880–1908)",
+      "url": "https://geometor.github.io/elements/bibliography/cantor-vorlesungen.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: cantor:vorlesungen Author: Moritz Cantor Work: Vorlesungen über Geschichte der Mathematik (1880–1908)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Moritz Cantor: Vorlesungen über Geschichte der Mathematik (1880–1908)",
+      "facets": {
+        "author": "Moritz Cantor",
+        "year": "1880",
+        "year_sort": 1880,
+        "year_display": "1880",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "cantor_vorlesungen"
+      },
+      "labels": [
+        "cite-cantor-vorlesungen"
+      ]
+    },
+    "bibliography/christensen-zeitschrift-math-phys": {
+      "id": "bibliography/christensen-zeitschrift-math-phys",
+      "docname": "bibliography/christensen-zeitschrift-math-phys",
+      "type": "reference",
+      "title": "Christensen: Zeitschrift Math Phys",
+      "url": "https://geometor.github.io/elements/bibliography/christensen-zeitschrift-math-phys.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: christensen:zeitschrift-math-phys Author: Christensen Work: Zeitschrift Math Phys",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Christensen: Zeitschrift Math Phys",
+      "facets": {
+        "author": "Christensen"
+      },
+      "bib": {
+        "citation_key": "christensen_zeitschrift_math_phys"
+      },
+      "labels": [
+        "cite-christensen-zeitschrift-math-phys"
+      ]
+    },
+    "bibliography/chrystal-textbook-of-algebra": {
+      "id": "bibliography/chrystal-textbook-of-algebra",
+      "docname": "bibliography/chrystal-textbook-of-algebra",
+      "type": "reference",
+      "title": "Chrystal: Textbook Of Algebra",
+      "url": "https://geometor.github.io/elements/bibliography/chrystal-textbook-of-algebra.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: chrystal:textbook-of-algebra Author: Chrystal Work: Textbook Of Algebra",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Chrystal: Textbook Of Algebra",
+      "facets": {
+        "author": "Chrystal"
+      },
+      "bib": {
+        "citation_key": "chrystal_textbook_of_algebra"
+      },
+      "labels": [
+        "cite-chrystal-textbook-of-algebra"
+      ]
+    },
+    "bibliography/cossali-origine-algebra": {
+      "id": "bibliography/cossali-origine-algebra",
+      "docname": "bibliography/cossali-origine-algebra",
+      "type": "reference",
+      "title": "Cossali: Origine Algebra",
+      "url": "https://geometor.github.io/elements/bibliography/cossali-origine-algebra.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: cossali:origine-algebra Author: Cossali Work: Origine Algebra",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Cossali: Origine Algebra",
+      "facets": {
+        "author": "Cossali"
+      },
+      "bib": {
+        "citation_key": "cossali_origine_algebra"
+      },
+      "labels": [
+        "cite-cossali-origine-algebra"
+      ]
+    },
+    "bibliography/de-morgan-formal-logic": {
+      "id": "bibliography/de-morgan-formal-logic",
+      "docname": "bibliography/de-morgan-formal-logic",
+      "type": "reference",
+      "title": "Augustus De Morgan: Formal Logic (1847)",
+      "url": "https://geometor.github.io/elements/bibliography/de-morgan-formal-logic.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: de-morgan:formal-logic Author: Augustus De Morgan Work: Formal Logic (1847)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Augustus De Morgan: Formal Logic (1847)",
+      "facets": {
+        "author": "Augustus De Morgan",
+        "year": "1847",
+        "year_sort": 1847,
+        "year_display": "1847"
+      },
+      "bib": {
+        "citation_key": "de_morgan_formal_logic"
+      },
+      "labels": [
+        "cite-de-morgan-formal-logic"
+      ]
+    },
+    "bibliography/de-morgan-penny-cyclopaedia": {
+      "id": "bibliography/de-morgan-penny-cyclopaedia",
+      "docname": "bibliography/de-morgan-penny-cyclopaedia",
+      "type": "reference",
+      "title": "Augustus De Morgan: Articles in The Penny Cyclopaedia",
+      "url": "https://geometor.github.io/elements/bibliography/de-morgan-penny-cyclopaedia.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: de-morgan:penny-cyclopaedia Author: Augustus De Morgan Work: Articles in The Penny Cyclopaedia",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Augustus De Morgan: Articles in The Penny Cyclopaedia",
+      "facets": {
+        "author": "Augustus De Morgan"
+      },
+      "bib": {
+        "citation_key": "de_morgan_penny_cyclopaedia"
+      },
+      "labels": [
+        "cite-de-morgan-penny-cyclopaedia"
+      ]
+    },
+    "bibliography/de-paolis-elementi-di-geometria": {
+      "id": "bibliography/de-paolis-elementi-di-geometria",
+      "docname": "bibliography/de-paolis-elementi-di-geometria",
+      "type": "reference",
+      "title": "De Paolis: Elementi Di Geometria",
+      "url": "https://geometor.github.io/elements/bibliography/de-paolis-elementi-di-geometria.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: de-paolis:elementi-di-geometria Author: De Paolis Work: Elementi Di Geometria",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "De Paolis: Elementi Di Geometria",
+      "facets": {
+        "author": "De Paolis"
+      },
+      "bib": {
+        "citation_key": "de_paolis_elementi_di_geometria"
+      },
+      "labels": [
+        "cite-de-paolis-elementi-di-geometria"
+      ]
+    },
+    "bibliography/democritus-peri-alogon-grammon": {
+      "id": "bibliography/democritus-peri-alogon-grammon",
+      "docname": "bibliography/democritus-peri-alogon-grammon",
+      "type": "reference",
+      "title": "Democritus: Peri Alogon Grammon",
+      "url": "https://geometor.github.io/elements/bibliography/democritus-peri-alogon-grammon.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: democritus:peri-alogon-grammon Author: Democritus Work: Peri Alogon Grammon",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Democritus: Peri Alogon Grammon",
+      "facets": {
+        "author": "Democritus"
+      },
+      "bib": {
+        "citation_key": "democritus_peri_alogon_grammon"
+      },
+      "labels": [
+        "cite-democritus-peri-alogon-grammon"
+      ]
+    },
+    "bibliography/diogenes-laertius-vitae": {
+      "id": "bibliography/diogenes-laertius-vitae",
+      "docname": "bibliography/diogenes-laertius-vitae",
+      "type": "reference",
+      "title": "Diogenes Laertius: Lives and Opinions of Eminent Philosophers",
+      "url": "https://geometor.github.io/elements/bibliography/diogenes-laertius-vitae.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: diogenes-laertius:vitae Author: Diogenes Laertius Work: Lives and Opinions of Eminent Philosophers",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Diogenes Laertius: Lives and Opinions of Eminent Philosophers",
+      "facets": {
+        "author": "Diogenes Laertius"
+      },
+      "bib": {
+        "citation_key": "diogenes_laertius_vitae"
+      },
+      "labels": [
+        "cite-diogenes-laertius-vitae"
+      ]
+    },
+    "bibliography/dodgson-euclid-and-modern-rivals": {
+      "id": "bibliography/dodgson-euclid-and-modern-rivals",
+      "docname": "bibliography/dodgson-euclid-and-modern-rivals",
+      "type": "reference",
+      "title": "Charles Lutwidge Dodgson (Lewis Carroll): Euclid and His Modern Rivals (1879)",
+      "url": "https://geometor.github.io/elements/bibliography/dodgson-euclid-and-modern-rivals.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: dodgson:euclid-and-modern-rivals Author: Charles Lutwidge Dodgson (Lewis Carroll) Work: Euclid and His Modern Rivals (1879)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Charles Lutwidge Dodgson (Lewis Carroll)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1879",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "dodgson_euclid_and_modern_rivals"
+      },
+      "labels": [
+        "cite-dodgson-euclid-and-modern-rivals"
+      ]
+    },
+    "bibliography/enestrom-bibliotheca-mathematica": {
+      "id": "bibliography/enestrom-bibliotheca-mathematica",
+      "docname": "bibliography/enestrom-bibliotheca-mathematica",
+      "type": "reference",
+      "title": "Enestrom: Bibliotheca Mathematica",
+      "url": "https://geometor.github.io/elements/bibliography/enestrom-bibliotheca-mathematica.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: enestrom:bibliotheca-mathematica Author: Enestrom Work: Bibliotheca Mathematica",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Enestrom: Bibliotheca Mathematica",
+      "facets": {
+        "author": "Enestrom"
+      },
+      "bib": {
+        "citation_key": "enestrom_bibliotheca_mathematica"
+      },
+      "labels": [
+        "cite-enestrom-bibliotheca-mathematica"
+      ]
+    },
+    "bibliography/euclid-data": {
+      "id": "bibliography/euclid-data",
+      "docname": "bibliography/euclid-data",
+      "type": "reference",
+      "title": "Euclid of Alexandria: Data (Δεδομένα)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-data.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:data Author: Euclid of Alexandria Work: Data (Δεδομένα)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_data"
+      },
+      "labels": [
+        "cite-euclid-data"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Euclid of Alexandria: Elements (Στοιχεῖα)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-elements.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:elements Author: Euclid of Alexandria Work: Elements (Στοιχεῖα)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/euclid-on-divisions": {
+      "id": "bibliography/euclid-on-divisions",
+      "docname": "bibliography/euclid-on-divisions",
+      "type": "reference",
+      "title": "Euclid of Alexandria: On Divisions of Figures (Περὶ διαιρέσεων βιβλίον)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-on-divisions.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:on-divisions Author: Euclid of Alexandria Work: On Divisions of Figures (Περὶ διαιρέσεων βιβλίον)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_on_divisions"
+      },
+      "labels": [
+        "cite-euclid-on-divisions"
+      ]
+    },
+    "bibliography/euclid-optics": {
+      "id": "bibliography/euclid-optics",
+      "docname": "bibliography/euclid-optics",
+      "type": "reference",
+      "title": "Euclid of Alexandria: Optics (Ὀπτικά)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-optics.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:optics Author: Euclid of Alexandria Work: Optics (Ὀπτικά)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_optics"
+      },
+      "labels": [
+        "cite-euclid-optics"
+      ]
+    },
+    "bibliography/euclid-phaenomena": {
+      "id": "bibliography/euclid-phaenomena",
+      "docname": "bibliography/euclid-phaenomena",
+      "type": "reference",
+      "title": "Euclid of Alexandria: Phaenomena (Φαινόμενα)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-phaenomena.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:phaenomena Author: Euclid of Alexandria Work: Phaenomena (Φαινόμενα)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_phaenomena"
+      },
+      "labels": [
+        "cite-euclid-phaenomena"
+      ]
+    },
+    "bibliography/euclid-porisms": {
+      "id": "bibliography/euclid-porisms",
+      "docname": "bibliography/euclid-porisms",
+      "type": "reference",
+      "title": "Euclid of Alexandria: Porisms (Πορίσματα)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-porisms.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:porisms Author: Euclid of Alexandria Work: Porisms (Πορίσματα)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_porisms"
+      },
+      "labels": [
+        "cite-euclid-porisms"
+      ]
+    },
+    "bibliography/euclid-sectio-canonis": {
+      "id": "bibliography/euclid-sectio-canonis",
+      "docname": "bibliography/euclid-sectio-canonis",
+      "type": "reference",
+      "title": "Euclid of Alexandria: Sectio Canonis (Κατατομὴ κανόνος)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-sectio-canonis.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:sectio-canonis Author: Euclid of Alexandria Work: Sectio Canonis (Κατατομὴ κανόνος)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_sectio_canonis"
+      },
+      "labels": [
+        "cite-euclid-sectio-canonis"
+      ]
+    },
+    "bibliography/euclid-surface-loci": {
+      "id": "bibliography/euclid-surface-loci",
+      "docname": "bibliography/euclid-surface-loci",
+      "type": "reference",
+      "title": "Euclid of Alexandria: Surface Loci (Τόποι πρὸς ἐπιφανείᾳ)",
+      "url": "https://geometor.github.io/elements/bibliography/euclid-surface-loci.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: euclid:surface-loci Author: Euclid of Alexandria Work: Surface Loci (Τόποι πρὸς ἐπιφανείᾳ)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_surface_loci"
+      },
+      "labels": [
+        "cite-euclid-surface-loci"
+      ]
+    },
+    "bibliography/eudemus-history-of-geometry": {
+      "id": "bibliography/eudemus-history-of-geometry",
+      "docname": "bibliography/eudemus-history-of-geometry",
+      "type": "reference",
+      "title": "Eudemus of Rhodes: History of Geometry (Γεωμετρικὴ Ἱστορία)",
+      "url": "https://geometor.github.io/elements/bibliography/eudemus-history-of-geometry.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: eudemus:history-of-geometry Author: Eudemus of Rhodes Work: History of Geometry (Γεωμετρικὴ Ἱστορία)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Eudemus of Rhodes: History of Geometry (Γεωμετρικὴ Ἱστορία)",
+      "facets": {
+        "author": "Eudemus of Rhodes"
+      },
+      "bib": {
+        "citation_key": "eudemus_history_of_geometry"
+      },
+      "labels": [
+        "cite-eudemus-history-of-geometry"
+      ]
+    },
+    "bibliography/eutocius-in-archimedem": {
+      "id": "bibliography/eutocius-in-archimedem",
+      "docname": "bibliography/eutocius-in-archimedem",
+      "type": "reference",
+      "title": "Eutocius of Ascalon: Commentaries on Archimedes’ On the Sphere and Cylinder",
+      "url": "https://geometor.github.io/elements/bibliography/eutocius-in-archimedem.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: eutocius:in-archimedem Author: Eutocius of Ascalon Work: Commentaries on Archimedes’ On the Sphere and Cylinder",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Eutocius of Ascalon: Commentaries on Archimedes’ On the Sphere and Cylinder",
+      "facets": {
+        "author": "Eutocius of Ascalon",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "eutocius_in_archimedem"
+      },
+      "labels": [
+        "cite-eutocius-in-archimedem"
+      ]
+    },
+    "bibliography/fibonacci-liber-abaci": {
+      "id": "bibliography/fibonacci-liber-abaci",
+      "docname": "bibliography/fibonacci-liber-abaci",
+      "type": "reference",
+      "title": "Leonardo of Pisa (Fibonacci): Liber Abaci (1202 / 1228)",
+      "url": "https://geometor.github.io/elements/bibliography/fibonacci-liber-abaci.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: fibonacci:liber-abaci Author: Leonardo of Pisa (Fibonacci) Work: Liber Abaci (1202 / 1228)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Leonardo of Pisa (Fibonacci): Liber Abaci (1202 / 1228)",
+      "facets": {
+        "author": "Leonardo of Pisa (Fibonacci)",
+        "year": "1202",
+        "year_sort": 1202,
+        "year_display": "1202",
+        "edition_year": "1228"
+      },
+      "bib": {
+        "citation_key": "fibonacci_liber_abaci"
+      },
+      "labels": [
+        "cite-fibonacci-liber-abaci"
+      ]
+    },
+    "bibliography/hankel-geschichte": {
+      "id": "bibliography/hankel-geschichte",
+      "docname": "bibliography/hankel-geschichte",
+      "type": "reference",
+      "title": "Hermann Hankel: Zur Geschichte der Mathematik in Alterthum und Mittelalter (1874)",
+      "url": "https://geometor.github.io/elements/bibliography/hankel-geschichte.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: hankel:geschichte Author: Hermann Hankel Work: Zur Geschichte der Mathematik in Alterthum und Mittelalter (1874)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Hermann Hankel: Zur Geschichte der Mathematik in Alterthum und Mittelalter (1874)",
+      "facets": {
+        "author": "Hermann Hankel",
+        "year": "1874",
+        "year_sort": 1874,
+        "year_display": "1874"
+      },
+      "bib": {
+        "citation_key": "hankel_geschichte"
+      },
+      "labels": [
+        "cite-hankel-geschichte"
+      ]
+    },
+    "bibliography/heath-1926": {
+      "id": "bibliography/heath-1926",
+      "docname": "bibliography/heath-1926",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary, 3 volumes",
+      "url": "https://geometor.github.io/elements/bibliography/heath-1926.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heath:1926 Translator & Editor: Sir Thomas Little Heath Full Title: The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary, 3 volumes…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1956",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "heath_1926"
+      },
+      "labels": [
+        "cite-heath-1926"
+      ]
+    },
+    "bibliography/heath-apollonius-of-perga": {
+      "id": "bibliography/heath-apollonius-of-perga",
+      "docname": "bibliography/heath-apollonius-of-perga",
+      "type": "reference",
+      "title": "Sir Thomas Little Heath: Apollonius of Perga: Treatise on Conic Sections (1896)",
+      "url": "https://geometor.github.io/elements/bibliography/heath-apollonius-of-perga.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heath:apollonius-of-perga Author: Sir Thomas Little Heath Work: Apollonius of Perga: Treatise on Conic Sections (1896)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Sir Thomas Little Heath: Apollonius of Perga: Treatise on Conic Sections (1896)",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1896"
+      },
+      "bib": {
+        "citation_key": "heath_apollonius_of_perga"
+      },
+      "labels": [
+        "cite-heath-apollonius-of-perga"
+      ]
+    },
+    "bibliography/heath-method-of-archimedes": {
+      "id": "bibliography/heath-method-of-archimedes",
+      "docname": "bibliography/heath-method-of-archimedes",
+      "type": "reference",
+      "title": "Sir Thomas Little Heath: The Method of Archimedes (1912)",
+      "url": "https://geometor.github.io/elements/bibliography/heath-method-of-archimedes.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heath:method-of-archimedes Author: Sir Thomas Little Heath Work: The Method of Archimedes (1912)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Sir Thomas Little Heath: The Method of Archimedes (1912)",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "heath_method_of_archimedes"
+      },
+      "labels": [
+        "cite-heath-method-of-archimedes"
+      ]
+    },
+    "bibliography/heath-works-of-archimedes": {
+      "id": "bibliography/heath-works-of-archimedes",
+      "docname": "bibliography/heath-works-of-archimedes",
+      "type": "reference",
+      "title": "Sir Thomas Little Heath: The Works of Archimedes (1897)",
+      "url": "https://geometor.github.io/elements/bibliography/heath-works-of-archimedes.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heath:works-of-archimedes Author: Sir Thomas Little Heath Work: The Works of Archimedes (1897)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Sir Thomas Little Heath: The Works of Archimedes (1897)",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "heath_works_of_archimedes"
+      },
+      "labels": [
+        "cite-heath-works-of-archimedes"
+      ]
+    },
+    "bibliography/heiberg-1883": {
+      "id": "bibliography/heiberg-1883",
+      "docname": "bibliography/heiberg-1883",
+      "type": "reference",
+      "title": "Euclidis Elementa, 5 volumes (Leipzig: B. G. Teubner, 1883–1888), forming Volumes I–V of Euclidis Opera Omnia",
+      "url": "https://geometor.github.io/elements/bibliography/heiberg-1883.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heiberg:1883 Editor: Johan Ludvig Heiberg Full Title: Euclidis Elementa, 5 volumes (Leipzig: B. G. Teubner, 1883–1888), forming Volumes I–V of Euclidis Opera Omnia. Significance: The definitive…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "1883",
+        "year_sort": 1883,
+        "year_label": "ca. 300 BCE",
+        "year_display": "1883",
+        "edition_year": "1888",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "heiberg_1883"
+      },
+      "labels": [
+        "cite-heiberg-1883"
+      ]
+    },
+    "bibliography/heiberg-archimedis-opera": {
+      "id": "bibliography/heiberg-archimedis-opera",
+      "docname": "bibliography/heiberg-archimedis-opera",
+      "type": "reference",
+      "title": "Johan Ludvig Heiberg: Archimedis Opera Omnia (Teubner)",
+      "url": "https://geometor.github.io/elements/bibliography/heiberg-archimedis-opera.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heiberg:archimedis-opera Author: Johan Ludvig Heiberg Work: Archimedis Opera Omnia (Teubner)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Johan Ludvig Heiberg: Archimedis Opera Omnia (Teubner)",
+      "facets": {
+        "author": "Johan Ludvig Heiberg"
+      },
+      "bib": {
+        "citation_key": "heiberg_archimedis_opera"
+      },
+      "labels": [
+        "cite-heiberg-archimedis-opera"
+      ]
+    },
+    "bibliography/heiberg-euklid-studien": {
+      "id": "bibliography/heiberg-euklid-studien",
+      "docname": "bibliography/heiberg-euklid-studien",
+      "type": "reference",
+      "title": "Johan Ludvig Heiberg: Litterargeschichtliche Studien über Euklid (1882)",
+      "url": "https://geometor.github.io/elements/bibliography/heiberg-euklid-studien.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heiberg:euklid-studien Author: Johan Ludvig Heiberg Work: Litterargeschichtliche Studien über Euklid (1882)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Johan Ludvig Heiberg: Litterargeschichtliche Studien über Euklid (1882)",
+      "facets": {
+        "author": "Johan Ludvig Heiberg",
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882"
+      },
+      "bib": {
+        "citation_key": "heiberg_euklid_studien"
+      },
+      "labels": [
+        "cite-heiberg-euklid-studien"
+      ]
+    },
+    "bibliography/heiberg-mathematisches-zu-aristoteles": {
+      "id": "bibliography/heiberg-mathematisches-zu-aristoteles",
+      "docname": "bibliography/heiberg-mathematisches-zu-aristoteles",
+      "type": "reference",
+      "title": "Johan Ludvig Heiberg: Mathematisches zu Aristoteles (1904)",
+      "url": "https://geometor.github.io/elements/bibliography/heiberg-mathematisches-zu-aristoteles.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heiberg:mathematisches-zu-aristoteles Author: Johan Ludvig Heiberg Work: Mathematisches zu Aristoteles (1904)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Johan Ludvig Heiberg: Mathematisches zu Aristoteles (1904)",
+      "facets": {
+        "author": "Johan Ludvig Heiberg",
+        "year": "1904",
+        "year_sort": 1904,
+        "year_display": "1904"
+      },
+      "bib": {
+        "citation_key": "heiberg_mathematisches_zu_aristoteles"
+      },
+      "labels": [
+        "cite-heiberg-mathematisches-zu-aristoteles"
+      ]
+    },
+    "bibliography/heron-dioptra": {
+      "id": "bibliography/heron-dioptra",
+      "docname": "bibliography/heron-dioptra",
+      "type": "reference",
+      "title": "Heron of Alexandria: Dioptra (Περὶ διόπτρας)",
+      "url": "https://geometor.github.io/elements/bibliography/heron-dioptra.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heron:dioptra Author: Heron of Alexandria Work: Dioptra (Περὶ διόπτρας)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Heron of Alexandria: Dioptra (Περὶ διόπτρας)",
+      "facets": {
+        "author": "Heron of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE"
+      },
+      "bib": {
+        "citation_key": "heron_dioptra"
+      },
+      "labels": [
+        "cite-heron-dioptra"
+      ]
+    },
+    "bibliography/heron-metrica": {
+      "id": "bibliography/heron-metrica",
+      "docname": "bibliography/heron-metrica",
+      "type": "reference",
+      "title": "Heron of Alexandria: Metrica (Μετρικά)",
+      "url": "https://geometor.github.io/elements/bibliography/heron-metrica.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: heron:metrica Author: Heron of Alexandria Work: Metrica (Μετρικά)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Heron of Alexandria: Metrica (Μετρικά)",
+      "facets": {
+        "author": "Heron of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE"
+      },
+      "bib": {
+        "citation_key": "heron_metrica"
+      },
+      "labels": [
+        "cite-heron-metrica"
+      ]
+    },
+    "bibliography/hilbert-grundlagen": {
+      "id": "bibliography/hilbert-grundlagen",
+      "docname": "bibliography/hilbert-grundlagen",
+      "type": "reference",
+      "title": "David Hilbert: Grundlagen der Geometrie (Foundations of Geometry, 1899)",
+      "url": "https://geometor.github.io/elements/bibliography/hilbert-grundlagen.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: hilbert:grundlagen Author: David Hilbert Work: Grundlagen der Geometrie (Foundations of Geometry, 1899)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "David Hilbert: Grundlagen der Geometrie (Foundations of Geometry, 1899)",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_grundlagen"
+      },
+      "labels": [
+        "cite-hilbert-grundlagen"
+      ]
+    },
+    "bibliography/hirsch-algebraischer-commentar": {
+      "id": "bibliography/hirsch-algebraischer-commentar",
+      "docname": "bibliography/hirsch-algebraischer-commentar",
+      "type": "reference",
+      "title": "Hirsch: Algebraischer Commentar",
+      "url": "https://geometor.github.io/elements/bibliography/hirsch-algebraischer-commentar.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: hirsch:algebraischer-commentar Author: Hirsch Work: Algebraischer Commentar",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Hirsch: Algebraischer Commentar",
+      "facets": {
+        "author": "Hirsch"
+      },
+      "bib": {
+        "citation_key": "hirsch_algebraischer_commentar"
+      },
+      "labels": [
+        "cite-hirsch-algebraischer-commentar"
+      ]
+    },
+    "bibliography/hultsch-neue-jahrbuecher": {
+      "id": "bibliography/hultsch-neue-jahrbuecher",
+      "docname": "bibliography/hultsch-neue-jahrbuecher",
+      "type": "reference",
+      "title": "Hultsch: Neue Jahrbuecher",
+      "url": "https://geometor.github.io/elements/bibliography/hultsch-neue-jahrbuecher.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: hultsch:neue-jahrbuecher Author: Hultsch Work: Neue Jahrbuecher",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Hultsch: Neue Jahrbuecher",
+      "facets": {
+        "author": "Hultsch"
+      },
+      "bib": {
+        "citation_key": "hultsch_neue_jahrbuecher"
+      },
+      "labels": [
+        "cite-hultsch-neue-jahrbuecher"
+      ]
+    },
+    "bibliography/iamblichus-in-nicomachi-arith": {
+      "id": "bibliography/iamblichus-in-nicomachi-arith",
+      "docname": "bibliography/iamblichus-in-nicomachi-arith",
+      "type": "reference",
+      "title": "Iamblichus: In Nicomachi Arithmeticam Introductionem",
+      "url": "https://geometor.github.io/elements/bibliography/iamblichus-in-nicomachi-arith.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: iamblichus:in-nicomachi-arith Author: Iamblichus Work: In Nicomachi Arithmeticam Introductionem",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Iamblichus: In Nicomachi Arithmeticam Introductionem",
+      "facets": {
+        "author": "Iamblichus"
+      },
+      "bib": {
+        "citation_key": "iamblichus_in_nicomachi_arith"
+      },
+      "labels": [
+        "cite-iamblichus-in-nicomachi-arith"
+      ]
+    },
+    "bibliography/ibn-al-nadim-fihrist": {
+      "id": "bibliography/ibn-al-nadim-fihrist",
+      "docname": "bibliography/ibn-al-nadim-fihrist",
+      "type": "reference",
+      "title": "Ibn al-Nadīm: Kitāb al-Fihrist (987 AD)",
+      "url": "https://geometor.github.io/elements/bibliography/ibn-al-nadim-fihrist.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: ibn-al-nadim:fihrist Author: Ibn al-Nadīm Work: Kitāb al-Fihrist (987 CE)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Ibn al-Nadīm: Kitāb al-Fihrist (987 AD)",
+      "facets": {
+        "author": "Ibn al-Nadīm",
+        "year": "987",
+        "year_sort": 987,
+        "year_label": "ca. 987 CE",
+        "year_display": "ca. 987 CE"
+      },
+      "bib": {
+        "citation_key": "ibn_al_nadim_fihrist"
+      },
+      "labels": [
+        "cite-ibn-al-nadim-fihrist"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/elements/bibliography.html",
+      "url": "https://geometor.github.io/elements/bibliography/",
       "kicker": "GEOMETOR • elements",
-      "description": "This unified bibliography documents the primary Greek critical editions, historical translations, and classical treatises underpinning the GEOMETOR edition of Euclid’s Elements.",
-      "description_source": "fallback",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "cite-heiberg-1883",
-        "cite-heath-1926",
-        "cite-simson-1756",
-        "cite-proclus-commentary",
-        "cite-alkinous-de-doctrina-platonis",
-        "cite-allman-greek-geometry",
-        "cite-apollonius-comparison-solids",
-        "cite-apollonius-conics",
-        "cite-apollonius-plane-loci",
-        "cite-apollonius-tactiones",
-        "cite-archimedes-conoids-and-spheroids",
-        "cite-archimedes-equilibrium-of-planes",
-        "cite-archimedes-liber-assumptorum",
-        "cite-archimedes-methodus",
-        "cite-archimedes-quadrature-of-parabola",
-        "cite-archimedes-sphere-and-cylinder",
-        "cite-aristaeus-comparison-five-solids",
-        "cite-aristaeus-solid-loci",
-        "cite-aristotle-anal-post",
-        "cite-aristotle-anal-prior",
-        "cite-aristotle-de-anima",
-        "cite-aristotle-de-caelo",
-        "cite-aristotle-eth-nic",
-        "cite-aristotle-met",
-        "cite-aristotle-meteorologica",
-        "cite-aristotle-phys",
-        "cite-aristotle-topics",
-        "cite-barrow-lectiones-cantabrigienses",
-        "cite-boethius-de-institutione-musica",
-        "cite-cantor-vorlesungen",
-        "cite-christensen-zeitschrift-math-phys",
-        "cite-chrystal-textbook-of-algebra",
-        "cite-cossali-origine-algebra",
-        "cite-de-morgan-formal-logic",
-        "cite-de-morgan-penny-cyclopaedia",
-        "cite-de-paolis-elementi-di-geometria",
-        "cite-democritus-peri-alogon-grammon",
-        "cite-diogenes-laertius-vitae",
-        "cite-dodgson-euclid-and-modern-rivals",
-        "cite-enestrom-bibliotheca-mathematica",
-        "cite-euclid-data",
-        "cite-euclid-elements",
-        "cite-euclid-on-divisions",
-        "cite-euclid-optics",
-        "cite-euclid-phaenomena",
-        "cite-euclid-porisms",
-        "cite-euclid-sectio-canonis",
-        "cite-euclid-surface-loci",
-        "cite-eudemus-history-of-geometry",
-        "cite-eutocius-in-archimedem",
-        "cite-fibonacci-liber-abaci",
-        "cite-hankel-geschichte",
-        "cite-heath-apollonius-of-perga",
-        "cite-heath-method-of-archimedes",
-        "cite-heath-works-of-archimedes",
-        "cite-heiberg-archimedis-opera",
-        "cite-heiberg-euklid-studien",
-        "cite-heiberg-mathematisches-zu-aristoteles",
-        "cite-heron-dioptra",
-        "cite-heron-metrica",
-        "cite-hilbert-grundlagen",
-        "cite-hirsch-algebraischer-commentar",
-        "cite-hultsch-neue-jahrbuecher",
-        "cite-iamblichus-in-nicomachi-arith",
-        "cite-ibn-al-nadim-fihrist",
-        "cite-kluge-de-euclidis-xiv-xv",
-        "cite-knoche-euklid-studien",
-        "cite-legendre-elements-de-geometrie",
-        "cite-leotaud-cyclomathia",
-        "cite-loria-scienze-esatte",
-        "cite-nesselmann-algebra-der-griechen",
-        "cite-nicomachus-intro-arith",
-        "cite-nixon-euclid-revised",
-        "cite-pappus-collectio",
-        "cite-pasch-neuere-geometrie",
-        "cite-pauly-wissowa-real-encyclopaedie",
-        "cite-plato-laws",
-        "cite-plato-meno",
-        "cite-plato-parm",
-        "cite-plato-rep",
-        "cite-plato-sophist",
-        "cite-plato-theaetetus",
-        "cite-plato-timaeus",
-        "cite-plutarch-de-communibus-notitiis",
-        "cite-plutarch-de-defectu-oraculorum",
-        "cite-poselger-zehnte-buch",
-        "cite-proclus-in-euclid",
-        "cite-proclus-in-platonis-timaeum",
-        "cite-ptolemy-syntaxis",
-        "cite-saccheri-euclides-vindicatus",
-        "cite-serenus-de-sectione-coni",
-        "cite-simon-euclid-1901",
-        "cite-simplicius-in-physica",
-        "cite-staeckel-engel-parallellinien",
-        "cite-stevin-appendice-incommensurables",
-        "cite-stevin-oeuvres-mathematiques",
-        "cite-stifel-arithmetica-integra",
-        "cite-stobaeus-eclogae",
-        "cite-suter-mathematiker-araber",
-        "cite-tannery-geometrie-grecque",
-        "cite-tannery-memoires-bordeaux",
-        "cite-theodosius-sphaerica",
-        "cite-vitali-questioni",
-        "cite-wallis-de-angulo-contactus",
-        "cite-woepcke-memoires-academie",
-        "cite-zeuthen-geschichte-altertum",
+        "bibliography"
+      ]
+    },
+    "bibliography/kluge-de-euclidis-xiv-xv": {
+      "id": "bibliography/kluge-de-euclidis-xiv-xv",
+      "docname": "bibliography/kluge-de-euclidis-xiv-xv",
+      "type": "reference",
+      "title": "Kluge: De Euclidis Xiv Xv",
+      "url": "https://geometor.github.io/elements/bibliography/kluge-de-euclidis-xiv-xv.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: kluge:de-euclidis-xiv-xv Author: Kluge Work: De Euclidis Xiv Xv",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Kluge: De Euclidis Xiv Xv",
+      "facets": {
+        "author": "Kluge"
+      },
+      "bib": {
+        "citation_key": "kluge_de_euclidis_xiv_xv"
+      },
+      "labels": [
+        "cite-kluge-de-euclidis-xiv-xv"
+      ]
+    },
+    "bibliography/knoche-euklid-studien": {
+      "id": "bibliography/knoche-euklid-studien",
+      "docname": "bibliography/knoche-euklid-studien",
+      "type": "reference",
+      "title": "Knoche: Euklid Studien",
+      "url": "https://geometor.github.io/elements/bibliography/knoche-euklid-studien.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: knoche:euklid-studien Author: Knoche Work: Euklid Studien",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Knoche: Euklid Studien",
+      "facets": {
+        "author": "Knoche"
+      },
+      "bib": {
+        "citation_key": "knoche_euklid_studien"
+      },
+      "labels": [
+        "cite-knoche-euklid-studien"
+      ]
+    },
+    "bibliography/legendre-elements-de-geometrie": {
+      "id": "bibliography/legendre-elements-de-geometrie",
+      "docname": "bibliography/legendre-elements-de-geometrie",
+      "type": "reference",
+      "title": "Adrien-Marie Legendre: Éléments de géométrie (1794)",
+      "url": "https://geometor.github.io/elements/bibliography/legendre-elements-de-geometrie.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: legendre:elements-de-geometrie Author: Adrien-Marie Legendre Work: Éléments de géométrie (1794)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Adrien-Marie Legendre",
+        "year": "1794",
+        "year_sort": 1794,
+        "year_label": "ca. 300 BCE",
+        "year_display": "1794",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "legendre_elements_de_geometrie"
+      },
+      "labels": [
+        "cite-legendre-elements-de-geometrie"
+      ]
+    },
+    "bibliography/leotaud-cyclomathia": {
+      "id": "bibliography/leotaud-cyclomathia",
+      "docname": "bibliography/leotaud-cyclomathia",
+      "type": "reference",
+      "title": "Leotaud: Cyclomathia",
+      "url": "https://geometor.github.io/elements/bibliography/leotaud-cyclomathia.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: leotaud:cyclomathia Author: Leotaud Work: Cyclomathia",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Leotaud: Cyclomathia",
+      "facets": {
+        "author": "Leotaud"
+      },
+      "bib": {
+        "citation_key": "leotaud_cyclomathia"
+      },
+      "labels": [
+        "cite-leotaud-cyclomathia"
+      ]
+    },
+    "bibliography/loria-scienze-esatte": {
+      "id": "bibliography/loria-scienze-esatte",
+      "docname": "bibliography/loria-scienze-esatte",
+      "type": "reference",
+      "title": "Gino Loria: Le scienze esatte nell’ antica Grecia (1893–1902 / 1914)",
+      "url": "https://geometor.github.io/elements/bibliography/loria-scienze-esatte.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: loria:scienze-esatte Author: Gino Loria Work: Le scienze esatte nell’ antica Grecia (1893–1902 / 1914)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Gino Loria: Le scienze esatte nell’ antica Grecia (1893–1902 / 1914)",
+      "facets": {
+        "author": "Gino Loria",
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893",
+        "edition_year": "1914"
+      },
+      "bib": {
+        "citation_key": "loria_scienze_esatte"
+      },
+      "labels": [
+        "cite-loria-scienze-esatte"
+      ]
+    },
+    "bibliography/nesselmann-algebra-der-griechen": {
+      "id": "bibliography/nesselmann-algebra-der-griechen",
+      "docname": "bibliography/nesselmann-algebra-der-griechen",
+      "type": "reference",
+      "title": "G. H. F. Nesselmann: Die Algebra der Griechen (1842)",
+      "url": "https://geometor.github.io/elements/bibliography/nesselmann-algebra-der-griechen.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: nesselmann:algebra-der-griechen Author: G. H. F. Nesselmann Work: Die Algebra der Griechen (1842)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "G. H. F. Nesselmann: Die Algebra der Griechen (1842)",
+      "facets": {
+        "author": "G. H. F. Nesselmann",
+        "year": "1842",
+        "year_sort": 1842,
+        "year_display": "1842"
+      },
+      "bib": {
+        "citation_key": "nesselmann_algebra_der_griechen"
+      },
+      "labels": [
+        "cite-nesselmann-algebra-der-griechen"
+      ]
+    },
+    "bibliography/nicomachus-intro-arith": {
+      "id": "bibliography/nicomachus-intro-arith",
+      "docname": "bibliography/nicomachus-intro-arith",
+      "type": "reference",
+      "title": "Nicomachus of Gerasa: Introductio Arithmetica",
+      "url": "https://geometor.github.io/elements/bibliography/nicomachus-intro-arith.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: nicomachus:intro-arith Author: Nicomachus of Gerasa Work: Introductio Arithmetica",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Nicomachus of Gerasa: Introductio Arithmetica",
+      "facets": {
+        "author": "Nicomachus of Gerasa",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE"
+      },
+      "bib": {
+        "citation_key": "nicomachus_intro_arith"
+      },
+      "labels": [
+        "cite-nicomachus-intro-arith"
+      ]
+    },
+    "bibliography/nixon-euclid-revised": {
+      "id": "bibliography/nixon-euclid-revised",
+      "docname": "bibliography/nixon-euclid-revised",
+      "type": "reference",
+      "title": "Nixon: Euclid Revised",
+      "url": "https://geometor.github.io/elements/bibliography/nixon-euclid-revised.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: nixon:euclid-revised Author: Nixon Work: Euclid Revised",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Nixon",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "nixon_euclid_revised"
+      },
+      "labels": [
+        "cite-nixon-euclid-revised"
+      ]
+    },
+    "bibliography/pappus-collectio": {
+      "id": "bibliography/pappus-collectio",
+      "docname": "bibliography/pappus-collectio",
+      "type": "reference",
+      "title": "Pappus of Alexandria: Mathematical Collection (Συναγωγή, ed. Hultsch)",
+      "url": "https://geometor.github.io/elements/bibliography/pappus-collectio.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: pappus:collectio Author: Pappus of Alexandria Work: Mathematical Collection (Συναγωγή, ed. Hultsch)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Pappus of Alexandria: Mathematical Collection (Συναγωγή, ed. Hultsch)",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE"
+      },
+      "bib": {
+        "citation_key": "pappus_collectio"
+      },
+      "labels": [
+        "cite-pappus-collectio"
+      ]
+    },
+    "bibliography/pasch-neuere-geometrie": {
+      "id": "bibliography/pasch-neuere-geometrie",
+      "docname": "bibliography/pasch-neuere-geometrie",
+      "type": "reference",
+      "title": "Moritz Pasch: Vorlesungen über neuere Geometrie (1882)",
+      "url": "https://geometor.github.io/elements/bibliography/pasch-neuere-geometrie.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: pasch:neuere-geometrie Author: Moritz Pasch Work: Vorlesungen über neuere Geometrie (1882)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Moritz Pasch: Vorlesungen über neuere Geometrie (1882)",
+      "facets": {
+        "author": "Moritz Pasch",
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882"
+      },
+      "bib": {
+        "citation_key": "pasch_neuere_geometrie"
+      },
+      "labels": [
+        "cite-pasch-neuere-geometrie"
+      ]
+    },
+    "bibliography/pauly-wissowa-real-encyclopaedie": {
+      "id": "bibliography/pauly-wissowa-real-encyclopaedie",
+      "docname": "bibliography/pauly-wissowa-real-encyclopaedie",
+      "type": "reference",
+      "title": "Pauly Wissowa: Real Encyclopaedie",
+      "url": "https://geometor.github.io/elements/bibliography/pauly-wissowa-real-encyclopaedie.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: pauly-wissowa:real-encyclopaedie Author: Pauly Wissowa Work: Real Encyclopaedie",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Pauly Wissowa: Real Encyclopaedie",
+      "facets": {
+        "author": "Pauly Wissowa"
+      },
+      "bib": {
+        "citation_key": "pauly_wissowa_real_encyclopaedie"
+      },
+      "labels": [
+        "cite-pauly-wissowa-real-encyclopaedie"
+      ]
+    },
+    "bibliography/plato-laws": {
+      "id": "bibliography/plato-laws",
+      "docname": "bibliography/plato-laws",
+      "type": "reference",
+      "title": "Plato: Laws (Νόμοι)",
+      "url": "https://geometor.github.io/elements/bibliography/plato-laws.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plato:laws Author: Plato Work: Laws (Νόμοι)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plato: Laws (Νόμοι)",
+      "facets": {
+        "author": "Plato",
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_laws"
+      },
+      "labels": [
+        "cite-plato-laws"
+      ]
+    },
+    "bibliography/plato-meno": {
+      "id": "bibliography/plato-meno",
+      "docname": "bibliography/plato-meno",
+      "type": "reference",
+      "title": "Plato: Meno (Μένων)",
+      "url": "https://geometor.github.io/elements/bibliography/plato-meno.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plato:meno Author: Plato Work: Meno (Μένων)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plato: Meno (Μένων)",
+      "facets": {
+        "author": "Plato",
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_meno"
+      },
+      "labels": [
+        "cite-plato-meno"
+      ]
+    },
+    "bibliography/plato-parm": {
+      "id": "bibliography/plato-parm",
+      "docname": "bibliography/plato-parm",
+      "type": "reference",
+      "title": "Plato: Parmenides (Παρμενίδης)",
+      "url": "https://geometor.github.io/elements/bibliography/plato-parm.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plato:parm Author: Plato Work: Parmenides (Παρμενίδης)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plato: Parmenides (Παρμενίδης)",
+      "facets": {
+        "author": "Plato",
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_parm"
+      },
+      "labels": [
+        "cite-plato-parm"
+      ]
+    },
+    "bibliography/plato-rep": {
+      "id": "bibliography/plato-rep",
+      "docname": "bibliography/plato-rep",
+      "type": "reference",
+      "title": "Plato: Republic (Πολιτεία)",
+      "url": "https://geometor.github.io/elements/bibliography/plato-rep.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plato:rep Author: Plato Work: Republic (Πολιτεία)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plato: Republic (Πολιτεία)",
+      "facets": {
+        "author": "Plato",
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_rep"
+      },
+      "labels": [
+        "cite-plato-rep"
+      ]
+    },
+    "bibliography/plato-sophist": {
+      "id": "bibliography/plato-sophist",
+      "docname": "bibliography/plato-sophist",
+      "type": "reference",
+      "title": "Plato: Sophist (Σοφιστής)",
+      "url": "https://geometor.github.io/elements/bibliography/plato-sophist.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plato:sophist Author: Plato Work: Sophist (Σοφιστής)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plato: Sophist (Σοφιστής)",
+      "facets": {
+        "author": "Plato",
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_sophist"
+      },
+      "labels": [
+        "cite-plato-sophist"
+      ]
+    },
+    "bibliography/plato-theaetetus": {
+      "id": "bibliography/plato-theaetetus",
+      "docname": "bibliography/plato-theaetetus",
+      "type": "reference",
+      "title": "Plato: Theaetetus (Θεαίτητος)",
+      "url": "https://geometor.github.io/elements/bibliography/plato-theaetetus.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plato:theaetetus Author: Plato Work: Theaetetus (Θεαίτητος)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plato: Theaetetus (Θεαίτητος)",
+      "facets": {
+        "author": "Plato",
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_theaetetus"
+      },
+      "labels": [
+        "cite-plato-theaetetus"
+      ]
+    },
+    "bibliography/plato-timaeus": {
+      "id": "bibliography/plato-timaeus",
+      "docname": "bibliography/plato-timaeus",
+      "type": "reference",
+      "title": "Plato: Timaeus (Τίμαιος)",
+      "url": "https://geometor.github.io/elements/bibliography/plato-timaeus.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plato:timaeus Author: Plato Work: Timaeus (Τίμαιος)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plato: Timaeus (Τίμαιος)",
+      "facets": {
+        "author": "Plato",
+        "year": "-380",
+        "year_sort": -380,
+        "year_label": "ca. 380 BCE",
+        "year_display": "ca. 380 BCE"
+      },
+      "bib": {
+        "citation_key": "plato_timaeus"
+      },
+      "labels": [
+        "cite-plato-timaeus"
+      ]
+    },
+    "bibliography/plutarch-de-communibus-notitiis": {
+      "id": "bibliography/plutarch-de-communibus-notitiis",
+      "docname": "bibliography/plutarch-de-communibus-notitiis",
+      "type": "reference",
+      "title": "Plutarch: De Communibus Notitiis adversus Stoicos",
+      "url": "https://geometor.github.io/elements/bibliography/plutarch-de-communibus-notitiis.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plutarch:de-communibus-notitiis Author: Plutarch Work: De Communibus Notitiis adversus Stoicos",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plutarch: De Communibus Notitiis adversus Stoicos",
+      "facets": {
+        "author": "Plutarch"
+      },
+      "bib": {
+        "citation_key": "plutarch_de_communibus_notitiis"
+      },
+      "labels": [
+        "cite-plutarch-de-communibus-notitiis"
+      ]
+    },
+    "bibliography/plutarch-de-defectu-oraculorum": {
+      "id": "bibliography/plutarch-de-defectu-oraculorum",
+      "docname": "bibliography/plutarch-de-defectu-oraculorum",
+      "type": "reference",
+      "title": "Plutarch: De Defectu Oraculorum",
+      "url": "https://geometor.github.io/elements/bibliography/plutarch-de-defectu-oraculorum.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: plutarch:de-defectu-oraculorum Author: Plutarch Work: De Defectu Oraculorum",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Plutarch: De Defectu Oraculorum",
+      "facets": {
+        "author": "Plutarch"
+      },
+      "bib": {
+        "citation_key": "plutarch_de_defectu_oraculorum"
+      },
+      "labels": [
+        "cite-plutarch-de-defectu-oraculorum"
+      ]
+    },
+    "bibliography/poselger-zehnte-buch": {
+      "id": "bibliography/poselger-zehnte-buch",
+      "docname": "bibliography/poselger-zehnte-buch",
+      "type": "reference",
+      "title": "Poselger: Zehnte Buch",
+      "url": "https://geometor.github.io/elements/bibliography/poselger-zehnte-buch.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: poselger:zehnte-buch Author: Poselger Work: Zehnte Buch",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Poselger: Zehnte Buch",
+      "facets": {
+        "author": "Poselger"
+      },
+      "bib": {
+        "citation_key": "poselger_zehnte_buch"
+      },
+      "labels": [
+        "cite-poselger-zehnte-buch"
+      ]
+    },
+    "bibliography/proclus-commentary": {
+      "id": "bibliography/proclus-commentary",
+      "docname": "bibliography/proclus-commentary",
+      "type": "reference",
+      "title": "Commentary on the First Book of Euclid’s Elements (Proclus)",
+      "url": "https://geometor.github.io/elements/bibliography/proclus-commentary.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: proclus:in-primum-euclidis Author: Proclus Diadochus Standard Edition: G. Friedlein, Procli Diadochi in primum Euclidis Elementorum librum commentarii (Leipzig: B. G. Teubner, 1873); English…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Proclus Diadochus",
+        "year": "888",
+        "year_sort": 888,
+        "year_label": "ca. 888 CE",
+        "year_display": "ca. 888 CE",
+        "edition_year": "1808",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "proclus_commentary"
+      },
+      "labels": [
+        "cite-proclus-commentary"
+      ]
+    },
+    "bibliography/proclus-in-euclid": {
+      "id": "bibliography/proclus-in-euclid",
+      "docname": "bibliography/proclus-in-euclid",
+      "type": "reference",
+      "title": "Proclus Diadochus: In Primum Euclidis Elementorum Librum Commentarii (ed. Friedlein, 1873)",
+      "url": "https://geometor.github.io/elements/bibliography/proclus-in-euclid.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: proclus:in-euclid Author: Proclus Diadochus Work: In Primum Euclidis Elementorum Librum Commentarii (ed. Friedlein, 1873)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Proclus Diadochus",
+        "year": "450",
+        "year_sort": 450,
+        "year_label": "ca. 450 CE",
+        "year_display": "ca. 450 CE",
+        "edition_year": "1873",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "proclus_in_euclid"
+      },
+      "labels": [
+        "cite-proclus-in-euclid"
+      ]
+    },
+    "bibliography/proclus-in-platonis-timaeum": {
+      "id": "bibliography/proclus-in-platonis-timaeum",
+      "docname": "bibliography/proclus-in-platonis-timaeum",
+      "type": "reference",
+      "title": "Proclus Diadochus: In Platonis Timaeum Commentaria",
+      "url": "https://geometor.github.io/elements/bibliography/proclus-in-platonis-timaeum.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: proclus:in-platonis-timaeum Author: Proclus Diadochus Work: In Platonis Timaeum Commentaria",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Proclus Diadochus: In Platonis Timaeum Commentaria",
+      "facets": {
+        "author": "Proclus Diadochus",
+        "year": "450",
+        "year_sort": 450,
+        "year_label": "ca. 450 CE",
+        "year_display": "ca. 450 CE"
+      },
+      "bib": {
+        "citation_key": "proclus_in_platonis_timaeum"
+      },
+      "labels": [
+        "cite-proclus-in-platonis-timaeum"
+      ]
+    },
+    "bibliography/ptolemy-syntaxis": {
+      "id": "bibliography/ptolemy-syntaxis",
+      "docname": "bibliography/ptolemy-syntaxis",
+      "type": "reference",
+      "title": "Claudius Ptolemy: Syntaxis Mathematica (Almagest)",
+      "url": "https://geometor.github.io/elements/bibliography/ptolemy-syntaxis.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: ptolemy:syntaxis Author: Claudius Ptolemy Work: Syntaxis Mathematica (Almagest)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Claudius Ptolemy: Syntaxis Mathematica (Almagest)",
+      "facets": {
+        "author": "Claudius Ptolemy",
+        "year": "150",
+        "year_sort": 150,
+        "year_label": "ca. 150 CE",
+        "year_display": "ca. 150 CE"
+      },
+      "bib": {
+        "citation_key": "ptolemy_syntaxis"
+      },
+      "labels": [
+        "cite-ptolemy-syntaxis"
+      ]
+    },
+    "bibliography/saccheri-euclides-vindicatus": {
+      "id": "bibliography/saccheri-euclides-vindicatus",
+      "docname": "bibliography/saccheri-euclides-vindicatus",
+      "type": "reference",
+      "title": "Girolamo Saccheri: Euclides ab omni naevo vindicatus (1733)",
+      "url": "https://geometor.github.io/elements/bibliography/saccheri-euclides-vindicatus.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: saccheri:euclides-vindicatus Author: Girolamo Saccheri Work: Euclides ab omni naevo vindicatus (1733)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Girolamo Saccheri: Euclides ab omni naevo vindicatus (1733)",
+      "facets": {
+        "author": "Girolamo Saccheri",
+        "year": "1733",
+        "year_sort": 1733,
+        "year_display": "1733"
+      },
+      "bib": {
+        "citation_key": "saccheri_euclides_vindicatus"
+      },
+      "labels": [
+        "cite-saccheri-euclides-vindicatus"
+      ]
+    },
+    "bibliography/serenus-de-sectione-coni": {
+      "id": "bibliography/serenus-de-sectione-coni",
+      "docname": "bibliography/serenus-de-sectione-coni",
+      "type": "reference",
+      "title": "Serenus of Antinoeia: On the Section of a Cone",
+      "url": "https://geometor.github.io/elements/bibliography/serenus-de-sectione-coni.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: serenus:de-sectione-coni Author: Serenus of Antinoeia Work: On the Section of a Cone",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Serenus of Antinoeia: On the Section of a Cone",
+      "facets": {
+        "author": "Serenus of Antinoeia"
+      },
+      "bib": {
+        "citation_key": "serenus_de_sectione_coni"
+      },
+      "labels": [
+        "cite-serenus-de-sectione-coni"
+      ]
+    },
+    "bibliography/simon-euclid-1901": {
+      "id": "bibliography/simon-euclid-1901",
+      "docname": "bibliography/simon-euclid-1901",
+      "type": "reference",
+      "title": "Max Simon: Euclid und die sechs planimetrischen Bücher (1901)",
+      "url": "https://geometor.github.io/elements/bibliography/simon-euclid-1901.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: simon:euclid-1901 Author: Max Simon Work: Euclid und die sechs planimetrischen Bücher (1901)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Max Simon",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1901",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "simon_euclid_1901"
+      },
+      "labels": [
+        "cite-simon-euclid-1901"
+      ]
+    },
+    "bibliography/simplicius-in-physica": {
+      "id": "bibliography/simplicius-in-physica",
+      "docname": "bibliography/simplicius-in-physica",
+      "type": "reference",
+      "title": "Simplicius of Cilicia: In Aristotelis Physicorum Libros Commentaria (ed. Diels)",
+      "url": "https://geometor.github.io/elements/bibliography/simplicius-in-physica.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: simplicius:in-physica Author: Simplicius of Cilicia Work: In Aristotelis Physicorum Libros Commentaria (ed. Diels)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Simplicius of Cilicia: In Aristotelis Physicorum Libros Commentaria (ed. Diels)",
+      "facets": {
+        "author": "Simplicius of Cilicia",
+        "year": "535",
+        "year_sort": 535,
+        "year_label": "ca. 535 CE",
+        "year_display": "ca. 535 CE"
+      },
+      "bib": {
+        "citation_key": "simplicius_in_physica"
+      },
+      "labels": [
+        "cite-simplicius-in-physica"
+      ]
+    },
+    "bibliography/simson-1756": {
+      "id": "bibliography/simson-1756",
+      "docname": "bibliography/simson-1756",
+      "type": "reference",
+      "title": "The Elements of Euclid, viz. the First Six Books, together with the Eleventh and Twelfth (Glasgow: Robert & Andrew Foulis",
+      "url": "https://geometor.github.io/elements/bibliography/simson-1756.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: simson:1756 Editor & Translator: Robert Simson Full Title: The Elements of Euclid, viz. the First Six Books, together with the Eleventh and Twelfth (Glasgow: Robert & Andrew Foulis, 1756 [Latin]…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1762",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "simson_1756"
+      },
+      "labels": [
+        "cite-simson-1756"
+      ]
+    },
+    "bibliography/staeckel-engel-parallellinien": {
+      "id": "bibliography/staeckel-engel-parallellinien",
+      "docname": "bibliography/staeckel-engel-parallellinien",
+      "type": "reference",
+      "title": "Paul Stäckel & Friedrich Engel: Die Theorie der Parallellinien von Euklid bis auf Gauss (1895)",
+      "url": "https://geometor.github.io/elements/bibliography/staeckel-engel-parallellinien.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: staeckel-engel:parallellinien Author: Paul Stäckel & Friedrich Engel Work: Die Theorie der Parallellinien von Euklid bis auf Gauss (1895)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Paul Stäckel & Friedrich Engel: Die Theorie der Parallellinien von Euklid bis auf Gauss (1895)",
+      "facets": {
+        "author": "Paul Stäckel & Friedrich Engel",
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895"
+      },
+      "bib": {
+        "citation_key": "staeckel_engel_parallellinien"
+      },
+      "labels": [
+        "cite-staeckel-engel-parallellinien"
+      ]
+    },
+    "bibliography/stevin-appendice-incommensurables": {
+      "id": "bibliography/stevin-appendice-incommensurables",
+      "docname": "bibliography/stevin-appendice-incommensurables",
+      "type": "reference",
+      "title": "Stevin: Appendice Incommensurables",
+      "url": "https://geometor.github.io/elements/bibliography/stevin-appendice-incommensurables.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: stevin:appendice-incommensurables Author: Stevin Work: Appendice Incommensurables",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Stevin: Appendice Incommensurables",
+      "facets": {
+        "author": "Stevin"
+      },
+      "bib": {
+        "citation_key": "stevin_appendice_incommensurables"
+      },
+      "labels": [
+        "cite-stevin-appendice-incommensurables"
+      ]
+    },
+    "bibliography/stevin-oeuvres-mathematiques": {
+      "id": "bibliography/stevin-oeuvres-mathematiques",
+      "docname": "bibliography/stevin-oeuvres-mathematiques",
+      "type": "reference",
+      "title": "Simon Stevin: Les Œuvres Mathématiques (1634)",
+      "url": "https://geometor.github.io/elements/bibliography/stevin-oeuvres-mathematiques.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: stevin:oeuvres-mathematiques Author: Simon Stevin Work: Les Œuvres Mathématiques (1634)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Simon Stevin: Les Œuvres Mathématiques (1634)",
+      "facets": {
+        "author": "Simon Stevin",
+        "year": "1634",
+        "year_sort": 1634,
+        "year_display": "1634"
+      },
+      "bib": {
+        "citation_key": "stevin_oeuvres_mathematiques"
+      },
+      "labels": [
+        "cite-stevin-oeuvres-mathematiques"
+      ]
+    },
+    "bibliography/stifel-arithmetica-integra": {
+      "id": "bibliography/stifel-arithmetica-integra",
+      "docname": "bibliography/stifel-arithmetica-integra",
+      "type": "reference",
+      "title": "Michael Stifel: Arithmetica Integra (1544)",
+      "url": "https://geometor.github.io/elements/bibliography/stifel-arithmetica-integra.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: stifel:arithmetica-integra Author: Michael Stifel Work: Arithmetica Integra (1544)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Michael Stifel: Arithmetica Integra (1544)",
+      "facets": {
+        "author": "Michael Stifel",
+        "year": "1544",
+        "year_sort": 1544,
+        "year_display": "1544"
+      },
+      "bib": {
+        "citation_key": "stifel_arithmetica_integra"
+      },
+      "labels": [
+        "cite-stifel-arithmetica-integra"
+      ]
+    },
+    "bibliography/stobaeus-eclogae": {
+      "id": "bibliography/stobaeus-eclogae",
+      "docname": "bibliography/stobaeus-eclogae",
+      "type": "reference",
+      "title": "Ioannes Stobaeus: Eclogae Physicae et Ethicae",
+      "url": "https://geometor.github.io/elements/bibliography/stobaeus-eclogae.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: stobaeus:eclogae Author: Ioannes Stobaeus Work: Eclogae Physicae et Ethicae",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Ioannes Stobaeus: Eclogae Physicae et Ethicae",
+      "facets": {
+        "author": "Ioannes Stobaeus"
+      },
+      "bib": {
+        "citation_key": "stobaeus_eclogae"
+      },
+      "labels": [
+        "cite-stobaeus-eclogae"
+      ]
+    },
+    "bibliography/suter-mathematiker-araber": {
+      "id": "bibliography/suter-mathematiker-araber",
+      "docname": "bibliography/suter-mathematiker-araber",
+      "type": "reference",
+      "title": "Heinrich Suter: Die Mathematiker und Astronomen der Araber und ihre Werke (1900)",
+      "url": "https://geometor.github.io/elements/bibliography/suter-mathematiker-araber.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: suter:mathematiker-araber Author: Heinrich Suter Work: Die Mathematiker und Astronomen der Araber und ihre Werke (1900)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Heinrich Suter: Die Mathematiker und Astronomen der Araber und ihre Werke (1900)",
+      "facets": {
+        "author": "Heinrich Suter",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "suter_mathematiker_araber"
+      },
+      "labels": [
+        "cite-suter-mathematiker-araber"
+      ]
+    },
+    "bibliography/tannery-geometrie-grecque": {
+      "id": "bibliography/tannery-geometrie-grecque",
+      "docname": "bibliography/tannery-geometrie-grecque",
+      "type": "reference",
+      "title": "Paul Tannery: La Géométrie grecque (1887)",
+      "url": "https://geometor.github.io/elements/bibliography/tannery-geometrie-grecque.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: tannery:geometrie-grecque Author: Paul Tannery Work: La Géométrie grecque (1887)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Paul Tannery: La Géométrie grecque (1887)",
+      "facets": {
+        "author": "Paul Tannery",
+        "year": "1887",
+        "year_sort": 1887,
+        "year_display": "1887"
+      },
+      "bib": {
+        "citation_key": "tannery_geometrie_grecque"
+      },
+      "labels": [
+        "cite-tannery-geometrie-grecque"
+      ]
+    },
+    "bibliography/tannery-memoires-bordeaux": {
+      "id": "bibliography/tannery-memoires-bordeaux",
+      "docname": "bibliography/tannery-memoires-bordeaux",
+      "type": "reference",
+      "title": "Paul Tannery: Memoires Bordeaux",
+      "url": "https://geometor.github.io/elements/bibliography/tannery-memoires-bordeaux.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: tannery:memoires-bordeaux Author: Paul Tannery Work: Memoires Bordeaux",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Paul Tannery: Memoires Bordeaux",
+      "facets": {
+        "author": "Paul Tannery"
+      },
+      "bib": {
+        "citation_key": "tannery_memoires_bordeaux"
+      },
+      "labels": [
+        "cite-tannery-memoires-bordeaux"
+      ]
+    },
+    "bibliography/theodosius-sphaerica": {
+      "id": "bibliography/theodosius-sphaerica",
+      "docname": "bibliography/theodosius-sphaerica",
+      "type": "reference",
+      "title": "Theodosius of Bithynia: Sphaerica (Σφαιρικά)",
+      "url": "https://geometor.github.io/elements/bibliography/theodosius-sphaerica.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: theodosius:sphaerica Author: Theodosius of Bithynia Work: Sphaerica (Σφαιρικά)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Theodosius of Bithynia: Sphaerica (Σφαιρικά)",
+      "facets": {
+        "author": "Theodosius of Bithynia",
+        "year": "-100",
+        "year_sort": -100,
+        "year_label": "ca. 100 BCE",
+        "year_display": "ca. 100 BCE"
+      },
+      "bib": {
+        "citation_key": "theodosius_sphaerica"
+      },
+      "labels": [
+        "cite-theodosius-sphaerica"
+      ]
+    },
+    "bibliography/vitali-questioni": {
+      "id": "bibliography/vitali-questioni",
+      "docname": "bibliography/vitali-questioni",
+      "type": "reference",
+      "title": "Vitali: Questioni",
+      "url": "https://geometor.github.io/elements/bibliography/vitali-questioni.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: vitali:questioni Author: Vitali Work: Questioni",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Vitali: Questioni",
+      "facets": {
+        "author": "Vitali"
+      },
+      "bib": {
+        "citation_key": "vitali_questioni"
+      },
+      "labels": [
+        "cite-vitali-questioni"
+      ]
+    },
+    "bibliography/wallis-de-angulo-contactus": {
+      "id": "bibliography/wallis-de-angulo-contactus",
+      "docname": "bibliography/wallis-de-angulo-contactus",
+      "type": "reference",
+      "title": "John Wallis: De Angulo Contactus et Semicirculi Disquisitio Geometrica (1656)",
+      "url": "https://geometor.github.io/elements/bibliography/wallis-de-angulo-contactus.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: wallis:de-angulo-contactus Author: John Wallis Work: De Angulo Contactus et Semicirculi Disquisitio Geometrica (1656)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "John Wallis: De Angulo Contactus et Semicirculi Disquisitio Geometrica (1656)",
+      "facets": {
+        "author": "John Wallis",
+        "year": "1656",
+        "year_sort": 1656,
+        "year_display": "1656"
+      },
+      "bib": {
+        "citation_key": "wallis_de_angulo_contactus"
+      },
+      "labels": [
+        "cite-wallis-de-angulo-contactus"
+      ]
+    },
+    "bibliography/woepcke-memoires-academie": {
+      "id": "bibliography/woepcke-memoires-academie",
+      "docname": "bibliography/woepcke-memoires-academie",
+      "type": "reference",
+      "title": "Woepcke: Memoires Academie",
+      "url": "https://geometor.github.io/elements/bibliography/woepcke-memoires-academie.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: woepcke:memoires-academie Author: Woepcke Work: Memoires Academie",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Woepcke: Memoires Academie",
+      "facets": {
+        "author": "Woepcke"
+      },
+      "bib": {
+        "citation_key": "woepcke_memoires_academie"
+      },
+      "labels": [
+        "cite-woepcke-memoires-academie"
+      ]
+    },
+    "bibliography/zeuthen-geschichte-altertum": {
+      "id": "bibliography/zeuthen-geschichte-altertum",
+      "docname": "bibliography/zeuthen-geschichte-altertum",
+      "type": "reference",
+      "title": "Hieronymus Georg Zeuthen: Geschichte der Mathematik im Altertum und Mittelalter (1896)",
+      "url": "https://geometor.github.io/elements/bibliography/zeuthen-geschichte-altertum.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: zeuthen:geschichte-altertum Author: Hieronymus Georg Zeuthen Work: Geschichte der Mathematik im Altertum und Mittelalter (1896)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Hieronymus Georg Zeuthen: Geschichte der Mathematik im Altertum und Mittelalter (1896)",
+      "facets": {
+        "author": "Hieronymus Georg Zeuthen",
+        "year": "1896",
+        "year_sort": 1896,
+        "year_display": "1896"
+      },
+      "bib": {
+        "citation_key": "zeuthen_geschichte_altertum"
+      },
+      "labels": [
+        "cite-zeuthen-geschichte-altertum"
+      ]
+    },
+    "bibliography/zeuthen-kegelschnitte": {
+      "id": "bibliography/zeuthen-kegelschnitte",
+      "docname": "bibliography/zeuthen-kegelschnitte",
+      "type": "reference",
+      "title": "Hieronymus Georg Zeuthen: Die Lehre von den Kegelschnitten im Altertum (1886)",
+      "url": "https://geometor.github.io/elements/bibliography/zeuthen-kegelschnitte.html",
+      "kicker": "GEOMETOR • elements",
+      "description": "Citation Key: zeuthen:kegelschnitte Author: Hieronymus Georg Zeuthen Work: Die Lehre von den Kegelschnitten im Altertum (1886)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Hieronymus Georg Zeuthen: Die Lehre von den Kegelschnitten im Altertum (1886)",
+      "facets": {
+        "author": "Hieronymus Georg Zeuthen",
+        "year": "1886",
+        "year_sort": 1886,
+        "year_display": "1886"
+      },
+      "bib": {
+        "citation_key": "zeuthen_kegelschnitte"
+      },
+      "labels": [
         "cite-zeuthen-kegelschnitte"
       ]
     },
@@ -45608,113 +48155,114 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-elements": "about/index",
-    "cite-heiberg-1883": "bibliography",
-    "cite-heath-1926": "bibliography",
-    "cite-simson-1756": "bibliography",
-    "cite-proclus-commentary": "bibliography",
-    "cite-alkinous-de-doctrina-platonis": "bibliography",
-    "cite-allman-greek-geometry": "bibliography",
-    "cite-apollonius-comparison-solids": "bibliography",
-    "cite-apollonius-conics": "bibliography",
-    "cite-apollonius-plane-loci": "bibliography",
-    "cite-apollonius-tactiones": "bibliography",
-    "cite-archimedes-conoids-and-spheroids": "bibliography",
-    "cite-archimedes-equilibrium-of-planes": "bibliography",
-    "cite-archimedes-liber-assumptorum": "bibliography",
-    "cite-archimedes-methodus": "bibliography",
-    "cite-archimedes-quadrature-of-parabola": "bibliography",
-    "cite-archimedes-sphere-and-cylinder": "bibliography",
-    "cite-aristaeus-comparison-five-solids": "bibliography",
-    "cite-aristaeus-solid-loci": "bibliography",
-    "cite-aristotle-anal-post": "bibliography",
-    "cite-aristotle-anal-prior": "bibliography",
-    "cite-aristotle-de-anima": "bibliography",
-    "cite-aristotle-de-caelo": "bibliography",
-    "cite-aristotle-eth-nic": "bibliography",
-    "cite-aristotle-met": "bibliography",
-    "cite-aristotle-meteorologica": "bibliography",
-    "cite-aristotle-phys": "bibliography",
-    "cite-aristotle-topics": "bibliography",
-    "cite-barrow-lectiones-cantabrigienses": "bibliography",
-    "cite-boethius-de-institutione-musica": "bibliography",
-    "cite-cantor-vorlesungen": "bibliography",
-    "cite-christensen-zeitschrift-math-phys": "bibliography",
-    "cite-chrystal-textbook-of-algebra": "bibliography",
-    "cite-cossali-origine-algebra": "bibliography",
-    "cite-de-morgan-formal-logic": "bibliography",
-    "cite-de-morgan-penny-cyclopaedia": "bibliography",
-    "cite-de-paolis-elementi-di-geometria": "bibliography",
-    "cite-democritus-peri-alogon-grammon": "bibliography",
-    "cite-diogenes-laertius-vitae": "bibliography",
-    "cite-dodgson-euclid-and-modern-rivals": "bibliography",
-    "cite-enestrom-bibliotheca-mathematica": "bibliography",
-    "cite-euclid-data": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-euclid-on-divisions": "bibliography",
-    "cite-euclid-optics": "bibliography",
-    "cite-euclid-phaenomena": "bibliography",
-    "cite-euclid-porisms": "bibliography",
-    "cite-euclid-sectio-canonis": "bibliography",
-    "cite-euclid-surface-loci": "bibliography",
-    "cite-eudemus-history-of-geometry": "bibliography",
-    "cite-eutocius-in-archimedem": "bibliography",
-    "cite-fibonacci-liber-abaci": "bibliography",
-    "cite-hankel-geschichte": "bibliography",
-    "cite-heath-apollonius-of-perga": "bibliography",
-    "cite-heath-method-of-archimedes": "bibliography",
-    "cite-heath-works-of-archimedes": "bibliography",
-    "cite-heiberg-archimedis-opera": "bibliography",
-    "cite-heiberg-euklid-studien": "bibliography",
-    "cite-heiberg-mathematisches-zu-aristoteles": "bibliography",
-    "cite-heron-dioptra": "bibliography",
-    "cite-heron-metrica": "bibliography",
-    "cite-hilbert-grundlagen": "bibliography",
-    "cite-hirsch-algebraischer-commentar": "bibliography",
-    "cite-hultsch-neue-jahrbuecher": "bibliography",
-    "cite-iamblichus-in-nicomachi-arith": "bibliography",
-    "cite-ibn-al-nadim-fihrist": "bibliography",
-    "cite-kluge-de-euclidis-xiv-xv": "bibliography",
-    "cite-knoche-euklid-studien": "bibliography",
-    "cite-legendre-elements-de-geometrie": "bibliography",
-    "cite-leotaud-cyclomathia": "bibliography",
-    "cite-loria-scienze-esatte": "bibliography",
-    "cite-nesselmann-algebra-der-griechen": "bibliography",
-    "cite-nicomachus-intro-arith": "bibliography",
-    "cite-nixon-euclid-revised": "bibliography",
-    "cite-pappus-collectio": "bibliography",
-    "cite-pasch-neuere-geometrie": "bibliography",
-    "cite-pauly-wissowa-real-encyclopaedie": "bibliography",
-    "cite-plato-laws": "bibliography",
-    "cite-plato-meno": "bibliography",
-    "cite-plato-parm": "bibliography",
-    "cite-plato-rep": "bibliography",
-    "cite-plato-sophist": "bibliography",
-    "cite-plato-theaetetus": "bibliography",
-    "cite-plato-timaeus": "bibliography",
-    "cite-plutarch-de-communibus-notitiis": "bibliography",
-    "cite-plutarch-de-defectu-oraculorum": "bibliography",
-    "cite-poselger-zehnte-buch": "bibliography",
-    "cite-proclus-in-euclid": "bibliography",
-    "cite-proclus-in-platonis-timaeum": "bibliography",
-    "cite-ptolemy-syntaxis": "bibliography",
-    "cite-saccheri-euclides-vindicatus": "bibliography",
-    "cite-serenus-de-sectione-coni": "bibliography",
-    "cite-simon-euclid-1901": "bibliography",
-    "cite-simplicius-in-physica": "bibliography",
-    "cite-staeckel-engel-parallellinien": "bibliography",
-    "cite-stevin-appendice-incommensurables": "bibliography",
-    "cite-stevin-oeuvres-mathematiques": "bibliography",
-    "cite-stifel-arithmetica-integra": "bibliography",
-    "cite-stobaeus-eclogae": "bibliography",
-    "cite-suter-mathematiker-araber": "bibliography",
-    "cite-tannery-geometrie-grecque": "bibliography",
-    "cite-tannery-memoires-bordeaux": "bibliography",
-    "cite-theodosius-sphaerica": "bibliography",
-    "cite-vitali-questioni": "bibliography",
-    "cite-wallis-de-angulo-contactus": "bibliography",
-    "cite-woepcke-memoires-academie": "bibliography",
-    "cite-zeuthen-geschichte-altertum": "bibliography",
-    "cite-zeuthen-kegelschnitte": "bibliography",
+    "cite-alkinous-de-doctrina-platonis": "bibliography/alkinous-de-doctrina-platonis",
+    "cite-allman-greek-geometry": "bibliography/allman-greek-geometry",
+    "cite-apollonius-comparison-solids": "bibliography/apollonius-comparison-solids",
+    "cite-apollonius-conics": "bibliography/apollonius-conics",
+    "cite-apollonius-plane-loci": "bibliography/apollonius-plane-loci",
+    "cite-apollonius-tactiones": "bibliography/apollonius-tactiones",
+    "cite-archimedes-conoids-and-spheroids": "bibliography/archimedes-conoids-and-spheroids",
+    "cite-archimedes-equilibrium-of-planes": "bibliography/archimedes-equilibrium-of-planes",
+    "cite-archimedes-liber-assumptorum": "bibliography/archimedes-liber-assumptorum",
+    "cite-archimedes-methodus": "bibliography/archimedes-methodus",
+    "cite-archimedes-quadrature-of-parabola": "bibliography/archimedes-quadrature-of-parabola",
+    "cite-archimedes-sphere-and-cylinder": "bibliography/archimedes-sphere-and-cylinder",
+    "cite-aristaeus-comparison-five-solids": "bibliography/aristaeus-comparison-five-solids",
+    "cite-aristaeus-solid-loci": "bibliography/aristaeus-solid-loci",
+    "cite-aristotle-anal-post": "bibliography/aristotle-anal-post",
+    "cite-aristotle-anal-prior": "bibliography/aristotle-anal-prior",
+    "cite-aristotle-de-anima": "bibliography/aristotle-de-anima",
+    "cite-aristotle-de-caelo": "bibliography/aristotle-de-caelo",
+    "cite-aristotle-eth-nic": "bibliography/aristotle-eth-nic",
+    "cite-aristotle-met": "bibliography/aristotle-met",
+    "cite-aristotle-meteorologica": "bibliography/aristotle-meteorologica",
+    "cite-aristotle-phys": "bibliography/aristotle-phys",
+    "cite-aristotle-topics": "bibliography/aristotle-topics",
+    "cite-barrow-lectiones-cantabrigienses": "bibliography/barrow-lectiones-cantabrigienses",
+    "cite-boethius-de-institutione-musica": "bibliography/boethius-de-institutione-musica",
+    "cite-cantor-vorlesungen": "bibliography/cantor-vorlesungen",
+    "cite-christensen-zeitschrift-math-phys": "bibliography/christensen-zeitschrift-math-phys",
+    "cite-chrystal-textbook-of-algebra": "bibliography/chrystal-textbook-of-algebra",
+    "cite-cossali-origine-algebra": "bibliography/cossali-origine-algebra",
+    "cite-de-morgan-formal-logic": "bibliography/de-morgan-formal-logic",
+    "cite-de-morgan-penny-cyclopaedia": "bibliography/de-morgan-penny-cyclopaedia",
+    "cite-de-paolis-elementi-di-geometria": "bibliography/de-paolis-elementi-di-geometria",
+    "cite-democritus-peri-alogon-grammon": "bibliography/democritus-peri-alogon-grammon",
+    "cite-diogenes-laertius-vitae": "bibliography/diogenes-laertius-vitae",
+    "cite-dodgson-euclid-and-modern-rivals": "bibliography/dodgson-euclid-and-modern-rivals",
+    "cite-enestrom-bibliotheca-mathematica": "bibliography/enestrom-bibliotheca-mathematica",
+    "cite-euclid-data": "bibliography/euclid-data",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-euclid-on-divisions": "bibliography/euclid-on-divisions",
+    "cite-euclid-optics": "bibliography/euclid-optics",
+    "cite-euclid-phaenomena": "bibliography/euclid-phaenomena",
+    "cite-euclid-porisms": "bibliography/euclid-porisms",
+    "cite-euclid-sectio-canonis": "bibliography/euclid-sectio-canonis",
+    "cite-euclid-surface-loci": "bibliography/euclid-surface-loci",
+    "cite-eudemus-history-of-geometry": "bibliography/eudemus-history-of-geometry",
+    "cite-eutocius-in-archimedem": "bibliography/eutocius-in-archimedem",
+    "cite-fibonacci-liber-abaci": "bibliography/fibonacci-liber-abaci",
+    "cite-hankel-geschichte": "bibliography/hankel-geschichte",
+    "cite-heath-1926": "bibliography/heath-1926",
+    "cite-heath-apollonius-of-perga": "bibliography/heath-apollonius-of-perga",
+    "cite-heath-method-of-archimedes": "bibliography/heath-method-of-archimedes",
+    "cite-heath-works-of-archimedes": "bibliography/heath-works-of-archimedes",
+    "cite-heiberg-1883": "bibliography/heiberg-1883",
+    "cite-heiberg-archimedis-opera": "bibliography/heiberg-archimedis-opera",
+    "cite-heiberg-euklid-studien": "bibliography/heiberg-euklid-studien",
+    "cite-heiberg-mathematisches-zu-aristoteles": "bibliography/heiberg-mathematisches-zu-aristoteles",
+    "cite-heron-dioptra": "bibliography/heron-dioptra",
+    "cite-heron-metrica": "bibliography/heron-metrica",
+    "cite-hilbert-grundlagen": "bibliography/hilbert-grundlagen",
+    "cite-hirsch-algebraischer-commentar": "bibliography/hirsch-algebraischer-commentar",
+    "cite-hultsch-neue-jahrbuecher": "bibliography/hultsch-neue-jahrbuecher",
+    "cite-iamblichus-in-nicomachi-arith": "bibliography/iamblichus-in-nicomachi-arith",
+    "cite-ibn-al-nadim-fihrist": "bibliography/ibn-al-nadim-fihrist",
+    "bibliography": "bibliography/index",
+    "cite-kluge-de-euclidis-xiv-xv": "bibliography/kluge-de-euclidis-xiv-xv",
+    "cite-knoche-euklid-studien": "bibliography/knoche-euklid-studien",
+    "cite-legendre-elements-de-geometrie": "bibliography/legendre-elements-de-geometrie",
+    "cite-leotaud-cyclomathia": "bibliography/leotaud-cyclomathia",
+    "cite-loria-scienze-esatte": "bibliography/loria-scienze-esatte",
+    "cite-nesselmann-algebra-der-griechen": "bibliography/nesselmann-algebra-der-griechen",
+    "cite-nicomachus-intro-arith": "bibliography/nicomachus-intro-arith",
+    "cite-nixon-euclid-revised": "bibliography/nixon-euclid-revised",
+    "cite-pappus-collectio": "bibliography/pappus-collectio",
+    "cite-pasch-neuere-geometrie": "bibliography/pasch-neuere-geometrie",
+    "cite-pauly-wissowa-real-encyclopaedie": "bibliography/pauly-wissowa-real-encyclopaedie",
+    "cite-plato-laws": "bibliography/plato-laws",
+    "cite-plato-meno": "bibliography/plato-meno",
+    "cite-plato-parm": "bibliography/plato-parm",
+    "cite-plato-rep": "bibliography/plato-rep",
+    "cite-plato-sophist": "bibliography/plato-sophist",
+    "cite-plato-theaetetus": "bibliography/plato-theaetetus",
+    "cite-plato-timaeus": "bibliography/plato-timaeus",
+    "cite-plutarch-de-communibus-notitiis": "bibliography/plutarch-de-communibus-notitiis",
+    "cite-plutarch-de-defectu-oraculorum": "bibliography/plutarch-de-defectu-oraculorum",
+    "cite-poselger-zehnte-buch": "bibliography/poselger-zehnte-buch",
+    "cite-proclus-commentary": "bibliography/proclus-commentary",
+    "cite-proclus-in-euclid": "bibliography/proclus-in-euclid",
+    "cite-proclus-in-platonis-timaeum": "bibliography/proclus-in-platonis-timaeum",
+    "cite-ptolemy-syntaxis": "bibliography/ptolemy-syntaxis",
+    "cite-saccheri-euclides-vindicatus": "bibliography/saccheri-euclides-vindicatus",
+    "cite-serenus-de-sectione-coni": "bibliography/serenus-de-sectione-coni",
+    "cite-simon-euclid-1901": "bibliography/simon-euclid-1901",
+    "cite-simplicius-in-physica": "bibliography/simplicius-in-physica",
+    "cite-simson-1756": "bibliography/simson-1756",
+    "cite-staeckel-engel-parallellinien": "bibliography/staeckel-engel-parallellinien",
+    "cite-stevin-appendice-incommensurables": "bibliography/stevin-appendice-incommensurables",
+    "cite-stevin-oeuvres-mathematiques": "bibliography/stevin-oeuvres-mathematiques",
+    "cite-stifel-arithmetica-integra": "bibliography/stifel-arithmetica-integra",
+    "cite-stobaeus-eclogae": "bibliography/stobaeus-eclogae",
+    "cite-suter-mathematiker-araber": "bibliography/suter-mathematiker-araber",
+    "cite-tannery-geometrie-grecque": "bibliography/tannery-geometrie-grecque",
+    "cite-tannery-memoires-bordeaux": "bibliography/tannery-memoires-bordeaux",
+    "cite-theodosius-sphaerica": "bibliography/theodosius-sphaerica",
+    "cite-vitali-questioni": "bibliography/vitali-questioni",
+    "cite-wallis-de-angulo-contactus": "bibliography/wallis-de-angulo-contactus",
+    "cite-woepcke-memoires-academie": "bibliography/woepcke-memoires-academie",
+    "cite-zeuthen-geschichte-altertum": "bibliography/zeuthen-geschichte-altertum",
+    "cite-zeuthen-kegelschnitte": "bibliography/zeuthen-kegelschnitte",
     "intro": "book-notes",
     "book i": "book-notes",
     "book 2": "book-notes",
