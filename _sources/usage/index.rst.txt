@@ -1,6 +1,9 @@
 :navigation: footer
 :order: 10
 :nav_title: Usage
+:kicker: Four-Track Reader & Python Construction Engine
+:description: Every proposition offers four synchronized views—Pseudocode, Video, Code, and Heath—backed by the geometor.elements Python engine, exact geometor.model construction scripts.
+:card_image: elements2/G.79/g1.svg
 
 ==================
 Using This Edition

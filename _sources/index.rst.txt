@@ -17,45 +17,13 @@ Constructive Elements
 Catalog & Interactive Reader
 ----------------------------
 
-.. container:: home-book-hero
+.. card:: elements2/index
+   :layout: hero
+   :highlights: G.17 (Euclid I.1) <elements2/G.17/index>, Begin at G.1 (Point) <elements2/G.1/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: elements2/G.17/g1.svg
-         :alt: G.17 (Euclid I.1) Equilateral Triangle Construction Diagram
-         :target: elements2/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Constructive Canon · Books I–XIII · G.1–G.601
-
-      **Elements 2.0 (The Constructive G-Index)** — Browse all 601 Euclidean axioms and propositions ordered by constructive dependency, from the first point definition (``G.1``) and equilateral triangle construction (``G.17`` / I.1) through Book XIII's Platonic solids, complete with ancestor graphs and interactive ``.euclid-graphic`` diagrams.
-
-      .. container:: home-actions
-
-         * :doc:`Explore the G-Index → <elements2/index>`
-         * :doc:`Start at G.17 (Euclid I.1) → <elements2/G.17/index>`
-         * :doc:`Begin at G.1 (Point) → <elements2/G.1/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: elements2/G.79/g1.svg
-         :alt: G.79 (Euclid I.47) Pythagorean Theorem Diagram
-         :target: usage/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Four-Track Reader & Python Construction Engine
-
-      **Synchronized Tracks & SymPy Modeling** — Every proposition offers four synchronized views—*Pseudocode*, *Video*, *Code*, and *Heath*—backed by the ``geometor.elements`` Python engine, exact ``geometor.model`` construction scripts, and Graphviz dependency subgraphs.
-
-      .. container:: home-actions
-
-         * :doc:`Reader's & Developer Guide → <usage/index>`
-         * :doc:`Inspect G.79 (Pythagorean Theorem) → <elements2/G.79/index>`
-         * :doc:`Python API Reference → <modules/index>`
+.. card:: usage/index
+   :layout: hero
+   :highlights: Inspect G.79 (Pythagorean Theorem) <elements2/G.79/index>, Python API Reference <modules/index>
 
 Key Features
 ------------
