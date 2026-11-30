@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Euclid, Sir Thomas Heath, Johan Ludvig Heiberg, Proclus, Pappus, and ancient commentators
-      * :doc:`Bibliography <bibliography>` — Critical Greek editions, manuscript witnesses, and historical translations
+      * :doc:`Bibliography </bibliography/index>` — Critical Greek editions, manuscript witnesses, and historical translations
       * :doc:`Orphaned Axioms <elements2/orphans>` — Classical definitions, postulates, and common notions outside the main proof DAG
 
    .. container:: home-col
@@ -76,7 +76,7 @@ Reference & Project
    about/index
    elements2/index
    people/index
-   bibliography
+   bibliography/index
    usage/index
    log/index
    modules/index
