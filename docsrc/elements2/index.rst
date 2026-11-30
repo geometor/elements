@@ -11,6 +11,9 @@
 :year_label: ca. 300 BCE
 :edition_year: 2026
 :excerpt: Computable constructive dependency DAG and exact symbolic proofs for Euclid's Elements.
+:kicker: Constructive Canon · Books I–XIII · G.1–G.601
+:description: Browse all 601 Euclidean axioms and propositions ordered by constructive dependency, from the first point definition (G.1).
+:card_image: elements2/G.17/g1.svg
 
 Elements 2.0
 ============
