@@ -76,6 +76,7 @@ Reference & Project
    about/index
    elements2/index
    people/index
+   sources/index
    bibliography/index
    usage/index
    log/index
