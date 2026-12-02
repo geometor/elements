@@ -48041,6 +48041,21 @@
         "person-zeuthen"
       ]
     },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/elements/sources/",
+      "kicker": "GEOMETOR • elements",
+      "description": "This codex organizes Elements 2.0 (G-Index) into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/elements/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
     "todos/circle_dimensions": {
       "id": "todos/circle_dimensions",
       "docname": "todos/circle_dimensions",
@@ -49675,6 +49690,7 @@
     "person-zeller": "people/zeller",
     "person-zeno": "people/zeno",
     "person-zenodorus": "people/zenodorus",
-    "person-zeuthen": "people/zeuthen"
+    "person-zeuthen": "people/zeuthen",
+    "sources": "sources/index"
   }
 }
